@@ -228,8 +228,45 @@ export function parseNaturalLanguageLocal(text, currentConfig) {
   };
 }
 
+async function callLLMEndpoint(llmCfg, messages, temperature = 0.2) {
+  const isLocal = ['127.0.0.1', 'localhost'].includes(window.location.hostname);
+  if (isLocal) {
+    try {
+      const resp = await fetch('/api/llm', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          baseUrl: llmCfg.baseUrl,
+          apiKey: llmCfg.apiKey,
+          model: llmCfg.model,
+          messages,
+          temperature,
+        }),
+      });
+      if (resp.ok) {
+        const data = await resp.json();
+        return data.content || '';
+      }
+    } catch {
+      // 静态模式下尝试直连
+    }
+  }
+  const endpoint = `${llmCfg.baseUrl.replace(/\/+$/, '')}/chat/completions`;
+  const upstream = await fetch(endpoint, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${llmCfg.apiKey}`,
+    },
+    body: JSON.stringify({ model: llmCfg.model, messages, temperature }),
+  });
+  if (!upstream.ok) throw new Error(`LLM HTTP ${upstream.status}`);
+  const data = await upstream.json();
+  return data?.choices?.[0]?.message?.content || '';
+}
+
 /**
- * 若用户配置了真实 LLM API，先通过本地代理 `/api/llm` 调用大模型做意图解析与深度分析；否则无缝走本地引擎
+ * 若用户配置了真实 LLM API，先通过本地代理 `/api/llm`（静态版直连）调用大模型做意图解析与深度分析；否则无缝走本地引擎
  */
 export async function runAIAdvisor(userText, currentConfig) {
   const llmCfg = getLLMConfig();
@@ -263,21 +300,9 @@ export async function runAIAdvisor(userText, currentConfig) {
 }
 用户输入：${userText}`;
 
-      const resp = await fetch('/api/llm', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          baseUrl: llmCfg.baseUrl,
-          apiKey: llmCfg.apiKey,
-          model: llmCfg.model,
-          messages: [{ role: 'user', content: parsePrompt }],
-          temperature: 0.1,
-        }),
-      });
-
-      if (resp.ok) {
-        const data = await resp.json();
-        const rawText = (data.content || '').replace(/```json|```/g, '').trim();
+      const rawContent = await callLLMEndpoint(llmCfg, [{ role: 'user', content: parsePrompt }], 0.1);
+      if (rawContent) {
+        const rawText = rawContent.replace(/```json|```/g, '').trim();
         const jsonObj = JSON.parse(rawText);
         for (const [k, v] of Object.entries(jsonObj)) {
           if (v !== null && v !== undefined && k !== 'futureWorkSwitch') {
@@ -362,31 +387,22 @@ export async function runAIAdvisor(userText, currentConfig) {
         },
       };
 
-      const advResp = await fetch('/api/llm', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          baseUrl: llmCfg.baseUrl,
-          apiKey: llmCfg.apiKey,
-          model: llmCfg.model,
-          messages: [
-            {
-              role: 'system',
-              content:
-                '你是「折中费雷达」AI双人租房调解官。你必须严格依据给定的确定性计算结果（绝不编造数字），用简练、真诚、懂上海、有同理心的口吻，分3点给出：1）为什么不要住中间 2）首选推荐站及避坑提醒 3）怎么跟对象谈房租分摊。总字数控制在220字以内。',
-            },
-            {
-              role: 'user',
-              content: `用户原始需求：${userText}\n引擎确定性计算结果：${JSON.stringify(factSummary)}`,
-            },
-          ],
-          temperature: 0.5,
-        }),
-      });
-      if (advResp.ok) {
-        const advData = await advResp.json();
-        if (advData.content) llmCustomReply = advData.content.trim();
-      }
+      const advText = await callLLMEndpoint(
+        llmCfg,
+        [
+          {
+            role: 'system',
+            content:
+              '你是「折中费雷达」AI双人租房调解官。你必须严格依据给定的确定性计算结果（绝不编造数字），用简练、真诚、懂上海、有同理心的口吻，分3点给出：1）为什么不要住中间 2）首选推荐站及避坑提醒 3）怎么跟对象谈房租分摊。总字数控制在220字以内。',
+          },
+          {
+            role: 'user',
+            content: `用户原始需求：${userText}\n引擎确定性计算结果：${JSON.stringify(factSummary)}`,
+          },
+        ],
+        0.5
+      );
+      if (advText) llmCustomReply = advText.trim();
     } catch (err) {
       console.warn('LLM 生成建议失败，使用确定性模板:', err);
     }

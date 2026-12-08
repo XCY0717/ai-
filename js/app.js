@@ -22,6 +22,7 @@ import {
 import { runAIAdvisor, getLLMConfig, saveLLMConfig } from './ai-agent.js';
 import { renderShanghaiMap, renderParetoChart, renderSharePoster } from './map-viz.js';
 import { icon } from './icons.js';
+import { loadStaticDatasets, geocodeOfficeStatic, saveLocalUgcReport } from './static-fallback.js';
 
 const AMAP_STORAGE_KEY = 'zhonghuan_ai_amap_key_v1';
 
@@ -46,6 +47,7 @@ const state = {
   lastAuditResult: null,
   posterMode: 'workbench',
   matrixActivePair: ['虹桥火车站', '人民广场'],
+  hasBackend: false,
 };
 
 const $ = (id) => document.getElementById(id);
@@ -563,20 +565,29 @@ async function runAndRenderAudit(fromUserClick = false) {
   const currentStationId = $('auditCurrentStation').value;
   const currentRent = Number($('auditCurrentRent').value) || 0;
 
-  // 若用户勾选了匿名贡献真实租金，提交至后端 UGC 校准库并热刷新数据
+  // 若用户勾选了匿名贡献真实租金，提交至后端 UGC 校准库（静态托管环境自动持久化至本地浏览器）
   if (fromUserClick && $('chkSubmitUgcRent')?.checked && currentRent >= 1600) {
     try {
-      const resp = await fetch('/api/rent/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+      let data = null;
+      if (state.hasBackend) {
+        const resp = await fetch('/api/rent/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            stationId: currentStationId,
+            quality: state.config.quality,
+            monthlyRent: currentRent,
+          }),
+        });
+        data = await resp.json();
+      } else {
+        data = saveLocalUgcReport({
           stationId: currentStationId,
           quality: state.config.quality,
           monthlyRent: currentRent,
-        }),
-      });
-      const data = await resp.json();
-      if (data.ok) {
+        });
+      }
+      if (data?.ok) {
         await loadLiveDatasetsFromServer();
         showToast(`已匿名收录该站租金校准（累计 ${data.totalReports} 条 UGC 样本）`);
       }
@@ -844,17 +855,23 @@ async function resolveOfficeAddress(targetPerson) {
   btn.textContent = '解析中';
 
   try {
-    const resp = await fetch('/api/amap/geocode', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ query, apiKey: getStoredAmapKey() }),
-    });
-    const res = await resp.json();
-    if (!res.ok) {
-      showToast(res.message || '地址解析失败');
-      return;
+    let geoData = null;
+    if (state.hasBackend) {
+      const resp = await fetch('/api/amap/geocode', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query, apiKey: getStoredAmapKey() }),
+      });
+      const res = await resp.json();
+      if (!res.ok) {
+        showToast(res.message || '地址解析失败');
+        return;
+      }
+      geoData = res.data;
+    } else {
+      geoData = await geocodeOfficeStatic(query, getStoredAmapKey());
     }
-    const { name, source, nearest } = res.data;
+    const { name, source, nearest } = geoData;
     const placeObj = {
       name,
       stationId: nearest.stationId,
@@ -884,54 +901,76 @@ async function resolveOfficeAddress(targetPerson) {
 }
 
 async function verifyStationWithAmapLive(item) {
+  const apiKey = getStoredAmapKey();
+  if (!state.hasBackend && !apiKey) {
+    showToast('当前为在线静态版，已预加载 504 组高德早高峰实测；填入个人高德 Key 可实时核验任意站点');
+    openSettingsModal('amap');
+    return;
+  }
   const btn = $('btnVerifyAmapRoute');
   if (btn) {
     btn.disabled = true;
     btn.textContent = '正在向高德请求早高峰实测...';
   }
-  const apiKey = getStoredAmapKey();
   const st = item.station;
   const workA = state.evalResult.workA;
   const workB = state.evalResult.workB;
 
+  const queryOne = async (fromSt, toSt) => {
+    if (state.hasBackend) {
+      const r = await fetch('/api/amap/transit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          origin: `${fromSt.lng},${fromSt.lat}`,
+          destination: `${toSt.lng},${toSt.lat}`,
+          apiKey,
+        }),
+      });
+      const d = await r.json();
+      if (d.ok) injectLiveAmapRoute(fromSt.id, toSt.id, d.data);
+      else throw new Error(d.message);
+      return;
+    }
+    // 静态托管模式：用用户自备高德 Web Key 直连
+    const params = new URLSearchParams({
+      key: apiKey,
+      origin: `${fromSt.lng},${fromSt.lat}`,
+      destination: `${toSt.lng},${toSt.lat}`,
+      city: '021',
+      cityd: '021',
+      strategy: '0',
+      time: '08:30',
+      extensions: 'base',
+    });
+    const r = await fetch(`https://restapi.amap.com/v3/direction/transit/integrated?${params.toString()}`);
+    const data = await r.json();
+    if (data.status !== '1') throw new Error(`高德接口错误：${data.info}`);
+    const best = [...(data?.route?.transits || [])].sort((a, b) => Number(a.duration) - Number(b.duration))[0];
+    if (!best) throw new Error('未规划出可用路线');
+    const lines = [];
+    for (const seg of best.segments || []) {
+      for (const bl of seg?.bus?.buslines || []) {
+        const m = String(bl?.name || '').match(/地铁(\d+)号线|(\d+)号线/);
+        const ln = m ? m[1] || m[2] : null;
+        if (ln && lines[lines.length - 1] !== ln) lines.push(ln);
+      }
+    }
+    injectLiveAmapRoute(fromSt.id, toSt.id, {
+      minutes: Math.max(8, Math.round(Number(best.duration) / 60)),
+      walkingMeters: Number(best.walking_distance) || 0,
+      fare: Math.round(Number(best.cost) || 4),
+      linesUsed: lines,
+      transfers: Math.max(0, lines.length - 1),
+      summary: lines.length === 0 ? '高德公交直达' : lines.length === 1 ? `${lines[0]}号线直达` : lines.map((l) => `${l}号线`).join(' → '),
+      source: 'amap-live',
+    });
+  };
+
   try {
     const tasks = [];
-    if (st.id !== workA.id) {
-      tasks.push(
-        fetch('/api/amap/transit', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            origin: `${st.lng},${st.lat}`,
-            destination: `${workA.lng},${workA.lat}`,
-            apiKey,
-          }),
-        })
-          .then((r) => r.json())
-          .then((d) => {
-            if (d.ok) injectLiveAmapRoute(st.id, workA.id, d.data);
-            else throw new Error(d.message);
-          })
-      );
-    }
-    if (st.id !== workB.id) {
-      tasks.push(
-        fetch('/api/amap/transit', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            origin: `${st.lng},${st.lat}`,
-            destination: `${workB.lng},${workB.lat}`,
-            apiKey,
-          }),
-        })
-          .then((r) => r.json())
-          .then((d) => {
-            if (d.ok) injectLiveAmapRoute(st.id, workB.id, d.data);
-            else throw new Error(d.message);
-          })
-      );
-    }
+    if (st.id !== workA.id) tasks.push(queryOne(st, workA));
+    if (st.id !== workB.id) tasks.push(queryOne(st, workB));
     await Promise.all(tasks);
     recomputeAndRender(true);
     showToast(`已完成「${st.name}」高德早高峰实测核验`);
@@ -942,15 +981,28 @@ async function verifyStationWithAmapLive(item) {
 }
 
 async function loadLiveDatasetsFromServer() {
-  try {
-    const resp = await fetch('/api/datasets');
-    if (!resp.ok) return;
-    const data = await resp.json();
-    applyLiveDatasets(data);
-    updateLLMStatusBadge();
-  } catch {
-    // 静态文件模式回退内置模型
+  // 优先尝试本地 Node 服务接口；若在 GitHub Pages 等纯静态托管环境下，自动无缝加载 ./data/*.json 预计算全量数据
+  const isLocalHost = ['127.0.0.1', 'localhost'].includes(window.location.hostname);
+  if (isLocalHost) {
+    try {
+      const resp = await fetch('/api/datasets');
+      const ct = resp.headers.get('content-type') || '';
+      if (resp.ok && ct.includes('application/json')) {
+        const data = await resp.json();
+        state.hasBackend = true;
+        applyLiveDatasets(data);
+        updateLLMStatusBadge();
+        return;
+      }
+    } catch {
+      // 回退静态 JSON 模式
+    }
   }
+
+  state.hasBackend = false;
+  const staticData = await loadStaticDatasets();
+  applyLiveDatasets(staticData);
+  updateLLMStatusBadge();
 }
 
 function renderLiveDataStatusInModal() {
@@ -1109,15 +1161,28 @@ function bindEvents() {
     const fb = $('amapTestFeedback');
     fb.className = 'feedback-line';
     fb.textContent = '正在向高德 Web 服务发送测试请求...';
+    const inputKey = $('amapApiKey').value.trim();
     try {
-      const resp = await fetch('/api/amap/test', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ apiKey: $('amapApiKey').value.trim() }),
-      });
-      const data = await resp.json();
-      fb.className = `feedback-line ${data.ok ? 'ok' : 'err'}`;
-      fb.textContent = data.message;
+      if (state.hasBackend) {
+        const resp = await fetch('/api/amap/test', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ apiKey: inputKey }),
+        });
+        const data = await resp.json();
+        fb.className = `feedback-line ${data.ok ? 'ok' : 'err'}`;
+        fb.textContent = data.message;
+      } else {
+        if (!inputKey) {
+          fb.className = 'feedback-line err';
+          fb.textContent = '在线静态版请先在此填入你的高德「Web服务」Key 后再测试';
+          return;
+        }
+        const r = await fetch(`https://restapi.amap.com/v3/geocode/geo?${new URLSearchParams({ key: inputKey, address: '上海人民广场', city: '上海' })}`);
+        const d = await r.json();
+        fb.className = `feedback-line ${d.status === '1' ? 'ok' : 'err'}`;
+        fb.textContent = d.status === '1' ? '高德 Web 服务直连测试通过' : `高德返回错误 [${d.infocode}] ${d.info}`;
+      }
     } catch (err) {
       fb.className = 'feedback-line err';
       fb.textContent = `请求失败：${err.message}`;
