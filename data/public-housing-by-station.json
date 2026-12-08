@@ -1,0 +1,1674 @@
+{
+  "meta": {
+    "source": "上海市公开公租房/保租房项目清单 (chenmisss/shanghai-landing-kit)",
+    "totalProjects": 707,
+    "coveredStations": 64,
+    "updatedAt": "2026-12-08"
+  },
+  "stations": {
+    "人民广场": [
+      {
+        "name": "魔方公寓西藏南路店",
+        "district": "黄浦区",
+        "address": "上海市黄浦区制造局路833弄",
+        "layout": "一居室",
+        "minRent": 3600,
+        "maxRent": 6410
+      },
+      {
+        "name": "长新公寓",
+        "district": "黄浦区",
+        "address": "黄浦区新闸路200号",
+        "layout": "二居室、一居室",
+        "minRent": 4135,
+        "maxRent": 9110
+      },
+      {
+        "name": "安遇公寓",
+        "district": "黄浦区",
+        "address": "上海市黄浦区新闸路126号",
+        "layout": "一居室",
+        "minRent": 5160,
+        "maxRent": 6900
+      }
+    ],
+    "静安寺": [
+      {
+        "name": "静航公寓",
+        "district": "静安区",
+        "address": "上海市静安区万航渡路858弄",
+        "layout": "单间、二居室、一居室",
+        "minRent": 3760,
+        "maxRent": 7720
+      },
+      {
+        "name": "简在公寓",
+        "district": "静安区",
+        "address": "静安区康定路977号",
+        "layout": "单间",
+        "minRent": 5178,
+        "maxRent": 12743
+      },
+      {
+        "name": "同济佳苑",
+        "district": "静安区",
+        "address": "上海市静安区康定路1033号",
+        "layout": "一居室",
+        "minRent": 5408,
+        "maxRent": 6336
+      }
+    ],
+    "陆家嘴": [
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      },
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      },
+      {
+        "name": "浦峻澜庭·周浦社区",
+        "district": "浦东新区",
+        "address": "上海市浦东新区关岳路8弄",
+        "layout": "一居室、二居室",
+        "minRent": 1579,
+        "maxRent": 6890
+      }
+    ],
+    "徐家汇": [
+      {
+        "name": "憓家优选",
+        "district": "徐汇区",
+        "address": "徐汇区南丹路368弄",
+        "layout": "三居室、二居室、一居室、多居室",
+        "minRent": 2336,
+        "maxRent": 13962
+      },
+      {
+        "name": "城投宽庭徐汇社区",
+        "district": "徐汇区",
+        "address": "上海市徐汇区漕溪路258弄",
+        "layout": "二居室、一居室、单间",
+        "minRent": 3818,
+        "maxRent": 12418
+      },
+      {
+        "name": "憓家安选-收储",
+        "district": "徐汇区",
+        "address": "徐汇区斜土路2365弄",
+        "layout": "二居室、一居室、三居室",
+        "minRent": 3849,
+        "maxRent": 6775
+      }
+    ],
+    "漕河泾开发区": [
+      {
+        "name": "美桔公寓",
+        "district": "徐汇区",
+        "address": "东漕河泾55号",
+        "layout": "一居室",
+        "minRent": 2205,
+        "maxRent": 7830
+      },
+      {
+        "name": "白居易新青年公寓（漕河泾店）",
+        "district": "徐汇区",
+        "address": "上海市徐汇区桂箐路7号",
+        "layout": "一居室",
+        "minRent": 2430,
+        "maxRent": 6255
+      },
+      {
+        "name": "田林青年公寓",
+        "district": "徐汇区",
+        "address": "上海市徐汇区中山西路1788弄",
+        "layout": "一居室",
+        "minRent": 2721,
+        "maxRent": 5377
+      }
+    ],
+    "虹桥火车站": [
+      {
+        "name": "虹桥乐贤居一期",
+        "district": "闵行区",
+        "address": "上海市闵行区北华路22弄",
+        "layout": "二居室、一居室",
+        "minRent": 2472,
+        "maxRent": 5220
+      },
+      {
+        "name": "虹桥乐贤居",
+        "district": "闵行区",
+        "address": "上海市闵行区北华路18弄",
+        "layout": "一居室、二居室",
+        "minRent": 3000,
+        "maxRent": 6533
+      },
+      {
+        "name": "上海地产城方璟智公寓",
+        "district": "闵行区",
+        "address": "申虹路1500弄",
+        "layout": "一居室、二居室",
+        "minRent": 3226,
+        "maxRent": 10522
+      }
+    ],
+    "五角场": [
+      {
+        "name": "城投宽庭·江湾社区",
+        "district": "杨浦区",
+        "address": "杨浦区国泓路392弄",
+        "layout": "二居室、三居室、一居室、单间",
+        "minRent": 4215,
+        "maxRent": 12670
+      },
+      {
+        "name": "中企云萃江湾",
+        "district": "杨浦区",
+        "address": "杨浦区江湾城路681弄",
+        "layout": "一居室、单间、三居室",
+        "minRent": 4227,
+        "maxRent": 9757
+      },
+      {
+        "name": "可遇新江湾",
+        "district": "杨浦区",
+        "address": "杨浦区国安路758弄",
+        "layout": "单间",
+        "minRent": 4473,
+        "maxRent": 11475
+      }
+    ],
+    "张江高科": [
+      {
+        "name": "纳仕丨张江社区右里X区",
+        "district": "浦东新区",
+        "address": "浦东新区孙桥路750弄",
+        "layout": "单间、一居室",
+        "minRent": 2579,
+        "maxRent": 4872
+      },
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      },
+      {
+        "name": "创业公寓",
+        "district": "浦东新区",
+        "address": "上海市浦东新区张江镇碧波路573弄",
+        "layout": "三居室、一居室、二居室",
+        "minRent": 1998,
+        "maxRent": 7668
+      }
+    ],
+    "南浦大桥": [
+      {
+        "name": "南舒房滨江店",
+        "district": "黄浦区",
+        "address": "中山南路1569号",
+        "layout": "一居室",
+        "minRent": 3280,
+        "maxRent": 7560
+      },
+      {
+        "name": "南外滩520公寓",
+        "district": "黄浦区",
+        "address": "上海市黄浦区陆家浜路458号",
+        "layout": "一居室",
+        "minRent": 3440,
+        "maxRent": 10790
+      },
+      {
+        "name": "南舒房滨江店二期",
+        "district": "黄浦区",
+        "address": "中山南路1569号",
+        "layout": "一居室",
+        "minRent": 4550,
+        "maxRent": 7250
+      }
+    ],
+    "世纪大道": [
+      {
+        "name": "福山路",
+        "district": "浦东新区",
+        "address": "福山路100弄",
+        "layout": "二居室",
+        "minRent": 5040,
+        "maxRent": 7218
+      },
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      },
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      }
+    ],
+    "陆家浜路": [
+      {
+        "name": "南舒房打浦店",
+        "district": "黄浦区",
+        "address": "上海市黄浦区斜土路766弄",
+        "layout": "一居室、多居室",
+        "minRent": 2830,
+        "maxRent": 6388
+      },
+      {
+        "name": "南外滩520公寓",
+        "district": "黄浦区",
+        "address": "上海市黄浦区陆家浜路458号",
+        "layout": "一居室",
+        "minRent": 3440,
+        "maxRent": 10790
+      },
+      {
+        "name": "魔方公寓西藏南路店",
+        "district": "黄浦区",
+        "address": "上海市黄浦区制造局路833弄",
+        "layout": "一居室",
+        "minRent": 3600,
+        "maxRent": 6410
+      }
+    ],
+    "打浦桥": [
+      {
+        "name": "南舒房打浦店",
+        "district": "黄浦区",
+        "address": "上海市黄浦区斜土路766弄",
+        "layout": "一居室、多居室",
+        "minRent": 2830,
+        "maxRent": 6388
+      },
+      {
+        "name": "光明里公寓（打浦路店）",
+        "district": "黄浦区",
+        "address": "打浦路198号",
+        "layout": "一居室",
+        "minRent": 5612,
+        "maxRent": 7557
+      },
+      {
+        "name": "黄浦区陕西南路287弄44号等项目",
+        "district": "黄浦区",
+        "address": "黄浦区陕西南路287弄",
+        "layout": "三居室、一居室、二居室",
+        "minRent": 1350,
+        "maxRent": 12915
+      }
+    ],
+    "陕西南路": [
+      {
+        "name": "黄浦区陕西南路287弄44号等项目",
+        "district": "黄浦区",
+        "address": "黄浦区陕西南路287弄",
+        "layout": "三居室、一居室、二居室",
+        "minRent": 1350,
+        "maxRent": 12915
+      },
+      {
+        "name": "卢宛佳园",
+        "district": "黄浦区",
+        "address": "顺昌路10号",
+        "layout": "三居室、二居室、一居室",
+        "minRent": 1710,
+        "maxRent": 21240
+      },
+      {
+        "name": "憓家安选",
+        "district": "徐汇区",
+        "address": "徐汇区龙华西路398弄",
+        "layout": "一居室、二居室",
+        "minRent": 1933,
+        "maxRent": 5298
+      }
+    ],
+    "中山公园": [
+      {
+        "name": "虹桥人才公寓（西区）",
+        "district": "长宁区",
+        "address": "上海市长宁区广虹路98弄",
+        "layout": "单间、多居室、二居室、一居室",
+        "minRent": 2418,
+        "maxRent": 9869
+      },
+      {
+        "name": "虹桥人才公寓(东区)",
+        "district": "长宁区",
+        "address": "上海市长宁区广虹路58弄",
+        "layout": "一居室、单间、二居室",
+        "minRent": 2770,
+        "maxRent": 7897
+      },
+      {
+        "name": "KB建滔",
+        "district": "长宁区",
+        "address": "上海市长宁区通协路269号",
+        "layout": "三居室、一居室、二居室",
+        "minRent": 3640,
+        "maxRent": 25230
+      }
+    ],
+    "江苏路": [
+      {
+        "name": "宸屿江苏路店",
+        "district": "长宁区",
+        "address": "江苏路581弄",
+        "layout": "二居室、一居室",
+        "minRent": 4395,
+        "maxRent": 8088
+      },
+      {
+        "name": "虹桥人才公寓（西区）",
+        "district": "长宁区",
+        "address": "上海市长宁区广虹路98弄",
+        "layout": "单间、多居室、二居室、一居室",
+        "minRent": 2418,
+        "maxRent": 9869
+      },
+      {
+        "name": "虹桥人才公寓(东区)",
+        "district": "长宁区",
+        "address": "上海市长宁区广虹路58弄",
+        "layout": "一居室、单间、二居室",
+        "minRent": 2770,
+        "maxRent": 7897
+      }
+    ],
+    "汉中路": [
+      {
+        "name": "和谐公寓",
+        "district": "静安区",
+        "address": "芷江中路373号",
+        "layout": "单间",
+        "minRent": 2300,
+        "maxRent": 2500
+      },
+      {
+        "name": "城家公寓上海火车站苏河一号店",
+        "district": "静安区",
+        "address": "恒丰路666号",
+        "layout": "一居室",
+        "minRent": 5500,
+        "maxRent": 9600
+      },
+      {
+        "name": "毛家弄",
+        "district": "静安区",
+        "address": "沪太路453弄65号",
+        "layout": "一居室",
+        "minRent": 968,
+        "maxRent": 3632
+      }
+    ],
+    "镇坪路": [
+      {
+        "name": "魔方公寓镇坪路店",
+        "district": "普陀区",
+        "address": "上海市普陀区中山北路2020号",
+        "layout": "一居室",
+        "minRent": 4680,
+        "maxRent": 6300
+      },
+      {
+        "name": "西部乐巢·和宜公寓",
+        "district": "普陀区",
+        "address": "普陀区中山北路1297弄",
+        "layout": "一居室",
+        "minRent": 2540,
+        "maxRent": 3060
+      },
+      {
+        "name": "魔方公寓石泉路店",
+        "district": "普陀区",
+        "address": "上海市普陀区石泉路475号",
+        "layout": "一居室、二居室",
+        "minRent": 4169,
+        "maxRent": 6799
+      }
+    ],
+    "老西门": [
+      {
+        "name": "黄浦区陕西南路287弄44号等项目",
+        "district": "黄浦区",
+        "address": "黄浦区陕西南路287弄",
+        "layout": "三居室、一居室、二居室",
+        "minRent": 1350,
+        "maxRent": 12915
+      },
+      {
+        "name": "卢宛佳园",
+        "district": "黄浦区",
+        "address": "顺昌路10号",
+        "layout": "三居室、二居室、一居室",
+        "minRent": 1710,
+        "maxRent": 21240
+      },
+      {
+        "name": "宁海公寓",
+        "district": "黄浦区",
+        "address": "宁海东路297号",
+        "layout": "一居室",
+        "minRent": 2385,
+        "maxRent": 4527
+      }
+    ],
+    "大木桥路": [
+      {
+        "name": "憓家安选-收储",
+        "district": "徐汇区",
+        "address": "徐汇区斜土路2365弄",
+        "layout": "二居室、一居室、三居室",
+        "minRent": 3849,
+        "maxRent": 6775
+      },
+      {
+        "name": "瑞盛宁苑",
+        "district": "徐汇区",
+        "address": "上海市徐汇区大木桥路889弄",
+        "layout": "一居室",
+        "minRent": 9845,
+        "maxRent": 10239
+      },
+      {
+        "name": "憓家安选",
+        "district": "徐汇区",
+        "address": "徐汇区龙华西路398弄",
+        "layout": "一居室、二居室",
+        "minRent": 1933,
+        "maxRent": 5298
+      }
+    ],
+    "上海体育馆": [
+      {
+        "name": "憓家安选",
+        "district": "徐汇区",
+        "address": "徐汇区龙华西路398弄",
+        "layout": "一居室、二居室",
+        "minRent": 1933,
+        "maxRent": 5298
+      },
+      {
+        "name": "城投宽庭徐汇社区",
+        "district": "徐汇区",
+        "address": "上海市徐汇区漕溪路258弄",
+        "layout": "二居室、一居室、单间",
+        "minRent": 3818,
+        "maxRent": 12418
+      },
+      {
+        "name": "徐房悦庭·M社区",
+        "district": "徐汇区",
+        "address": "上海市徐汇区漕溪路258弄",
+        "layout": "一居室、二居室",
+        "minRent": 3920,
+        "maxRent": 12830
+      }
+    ],
+    "北新泾": [
+      {
+        "name": "水仙楼",
+        "district": "长宁区",
+        "address": "仙霞路471弄",
+        "layout": "一居室",
+        "minRent": 2996,
+        "maxRent": 3882
+      },
+      {
+        "name": "城市e族青年公寓",
+        "district": "长宁区",
+        "address": "天山路597号",
+        "layout": "一居室",
+        "minRent": 3364,
+        "maxRent": 4810
+      },
+      {
+        "name": "九华汇智尚都公寓",
+        "district": "长宁区",
+        "address": "仙霞路437号",
+        "layout": "一居室",
+        "minRent": 5224,
+        "maxRent": 8229
+      }
+    ],
+    "淞虹路": [
+      {
+        "name": "临客公寓·荟临居",
+        "district": "长宁区",
+        "address": "协和路1599号",
+        "layout": "一居室",
+        "minRent": 4005,
+        "maxRent": 4347
+      },
+      {
+        "name": "虹桥人才公寓（西区）",
+        "district": "长宁区",
+        "address": "上海市长宁区广虹路98弄",
+        "layout": "单间、多居室、二居室、一居室",
+        "minRent": 2418,
+        "maxRent": 9869
+      },
+      {
+        "name": "虹桥人才公寓(东区)",
+        "district": "长宁区",
+        "address": "上海市长宁区广虹路58弄",
+        "layout": "一居室、单间、二居室",
+        "minRent": 2770,
+        "maxRent": 7897
+      }
+    ],
+    "威宁路": [
+      {
+        "name": "水仙楼",
+        "district": "长宁区",
+        "address": "仙霞路471弄",
+        "layout": "一居室",
+        "minRent": 2996,
+        "maxRent": 3882
+      },
+      {
+        "name": "城市e族青年公寓",
+        "district": "长宁区",
+        "address": "天山路597号",
+        "layout": "一居室",
+        "minRent": 3364,
+        "maxRent": 4810
+      },
+      {
+        "name": "九华汇智尚都公寓",
+        "district": "长宁区",
+        "address": "仙霞路437号",
+        "layout": "一居室",
+        "minRent": 5224,
+        "maxRent": 8229
+      }
+    ],
+    "金沙江路": [
+      {
+        "name": "魔方公寓长风公园店",
+        "district": "普陀区",
+        "address": "普陀区枣阳路251弄",
+        "layout": "单间",
+        "minRent": 2475,
+        "maxRent": 4993
+      },
+      {
+        "name": "西部乐巢·和宜公寓",
+        "district": "普陀区",
+        "address": "普陀区中山北路1297弄",
+        "layout": "一居室",
+        "minRent": 2540,
+        "maxRent": 3060
+      },
+      {
+        "name": "橙子公寓(兰溪店)",
+        "district": "普陀区",
+        "address": "曹杨七村100号",
+        "layout": "一居室",
+        "minRent": 3059,
+        "maxRent": 3696
+      }
+    ],
+    "同济大学": [
+      {
+        "name": "白居易新青年公寓同济店",
+        "district": "杨浦区",
+        "address": "上海市杨浦区四平路1088号",
+        "layout": "单间",
+        "minRent": 1881,
+        "maxRent": 6300
+      },
+      {
+        "name": "益辉光明酒店式公寓",
+        "district": "杨浦区",
+        "address": "上海市杨浦区鞍山路220号",
+        "layout": "单间",
+        "minRent": 1300,
+        "maxRent": 3279
+      },
+      {
+        "name": "彩虹小居军工路店",
+        "district": "杨浦区",
+        "address": "上海市杨浦区军工路100号",
+        "layout": "单间",
+        "minRent": 1190,
+        "maxRent": 4170
+      }
+    ],
+    "曲阳路": [
+      {
+        "name": "桂客公寓大柏树店",
+        "district": "虹口区",
+        "address": "上海市虹口区曲阳路701号",
+        "layout": "一居室",
+        "minRent": 4947,
+        "maxRent": 7482
+      },
+      {
+        "name": "代理经租（虹口区）",
+        "district": "虹口区",
+        "address": "曲阳路483弄等",
+        "layout": "一居室、二居室、三居室",
+        "minRent": 2988,
+        "maxRent": 7731
+      },
+      {
+        "name": "群宥公寓",
+        "district": "虹口区",
+        "address": "密云路665弄",
+        "layout": "单间",
+        "minRent": 3614,
+        "maxRent": 3799
+      }
+    ],
+    "赤峰路": [
+      {
+        "name": "代理经租（虹口区）",
+        "district": "虹口区",
+        "address": "曲阳路483弄等",
+        "layout": "一居室、二居室、三居室",
+        "minRent": 2988,
+        "maxRent": 7731
+      },
+      {
+        "name": "群宥公寓",
+        "district": "虹口区",
+        "address": "密云路665弄",
+        "layout": "单间",
+        "minRent": 3614,
+        "maxRent": 3799
+      },
+      {
+        "name": "筑堰公寓",
+        "district": "虹口区",
+        "address": "曲阳路561号",
+        "layout": "单间",
+        "minRent": 3672,
+        "maxRent": 4015
+      }
+    ],
+    "临平路": [
+      {
+        "name": "雷北诵芬公寓",
+        "district": "虹口区",
+        "address": "上海市虹口区天宝路884号",
+        "layout": "单间、二居室、一居室",
+        "minRent": 3257,
+        "maxRent": 6227
+      },
+      {
+        "name": "友间公寓四平路社区",
+        "district": "虹口区",
+        "address": "虹口区四平路333号",
+        "layout": "一居室、二居室",
+        "minRent": 3726,
+        "maxRent": 6057
+      },
+      {
+        "name": "东方·星苑（四平路）",
+        "district": "虹口区",
+        "address": "上海市虹口区四平路210号",
+        "layout": "单间",
+        "minRent": 4001,
+        "maxRent": 11616
+      }
+    ],
+    "龙阳路": [
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      },
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      },
+      {
+        "name": "浦峻澜庭·周浦社区",
+        "district": "浦东新区",
+        "address": "上海市浦东新区关岳路8弄",
+        "layout": "一居室、二居室",
+        "minRent": 1579,
+        "maxRent": 6890
+      }
+    ],
+    "上海科技馆": [
+      {
+        "name": "浦东新区杨高中路10弄1支弄44号201室等",
+        "district": "浦东新区",
+        "address": "杨高中路10弄",
+        "layout": "单间、二居室",
+        "minRent": 2796,
+        "maxRent": 4928
+      },
+      {
+        "name": "璟仁公寓",
+        "district": "浦东新区",
+        "address": "上海市浦东新区锦绣路5088弄",
+        "layout": "一居室、二居室",
+        "minRent": 4262,
+        "maxRent": 9183
+      },
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      }
+    ],
+    "石龙路": [
+      {
+        "name": "南站租赁住房",
+        "district": "徐汇区",
+        "address": "徐汇区老沪闵路333弄",
+        "layout": "一居室、二居室、三居室",
+        "minRent": 1960,
+        "maxRent": 6200
+      },
+      {
+        "name": "南站汇家",
+        "district": "徐汇区",
+        "address": "徐汇区老沪闵路385号",
+        "layout": "单间、一居室",
+        "minRent": 3222,
+        "maxRent": 7044
+      },
+      {
+        "name": "左岸曼居（贝壳新青年公寓）",
+        "district": "徐汇区",
+        "address": "上海市徐汇区老沪闵路809号",
+        "layout": "一居室",
+        "minRent": 3503,
+        "maxRent": 6091
+      }
+    ],
+    "上海南站": [
+      {
+        "name": "南站租赁住房",
+        "district": "徐汇区",
+        "address": "徐汇区老沪闵路333弄",
+        "layout": "一居室、二居室、三居室",
+        "minRent": 1960,
+        "maxRent": 6200
+      },
+      {
+        "name": "南站汇家",
+        "district": "徐汇区",
+        "address": "徐汇区老沪闵路385号",
+        "layout": "单间、一居室",
+        "minRent": 3222,
+        "maxRent": 7044
+      },
+      {
+        "name": "左岸曼居（贝壳新青年公寓）",
+        "district": "徐汇区",
+        "address": "上海市徐汇区老沪闵路809号",
+        "layout": "一居室",
+        "minRent": 3503,
+        "maxRent": 6091
+      }
+    ],
+    "桂林路": [
+      {
+        "name": "田林青年公寓",
+        "district": "徐汇区",
+        "address": "上海市徐汇区中山西路1788弄",
+        "layout": "一居室",
+        "minRent": 2721,
+        "maxRent": 5377
+      },
+      {
+        "name": "徐汇区桂林西街14弄23号等项目",
+        "district": "徐汇区",
+        "address": "桂林西街14弄",
+        "layout": "一居室、二居室",
+        "minRent": 3655,
+        "maxRent": 5780
+      },
+      {
+        "name": "建信·魔方田林精英社区",
+        "district": "徐汇区",
+        "address": "徐汇区漕溪路258弄",
+        "layout": "一居室",
+        "minRent": 5166,
+        "maxRent": 8518
+      }
+    ],
+    "娄山关路": [
+      {
+        "name": "城市e族青年公寓",
+        "district": "长宁区",
+        "address": "天山路597号",
+        "layout": "一居室",
+        "minRent": 3364,
+        "maxRent": 4810
+      },
+      {
+        "name": "城方社区·古北璟宏",
+        "district": "长宁区",
+        "address": "上海市长宁区红宝石路7号",
+        "layout": "二居室、三居室、一居室",
+        "minRent": 7999,
+        "maxRent": 19568
+      },
+      {
+        "name": "虹桥人才公寓（西区）",
+        "district": "长宁区",
+        "address": "上海市长宁区广虹路98弄",
+        "layout": "单间、多居室、二居室、一居室",
+        "minRent": 2418,
+        "maxRent": 9869
+      }
+    ],
+    "长风公园": [
+      {
+        "name": "魔方公寓长风公园店",
+        "district": "普陀区",
+        "address": "普陀区枣阳路251弄",
+        "layout": "单间",
+        "minRent": 2475,
+        "maxRent": 4993
+      },
+      {
+        "name": "隆渊公寓（长风公园店）",
+        "district": "普陀区",
+        "address": "大渡河路640号",
+        "layout": "二居室、一居室",
+        "minRent": 3632,
+        "maxRent": 5685
+      },
+      {
+        "name": "魔方公寓祁连山路店",
+        "district": "普陀区",
+        "address": "上海市普陀区绥德路601号",
+        "layout": "一居室",
+        "minRent": 1640,
+        "maxRent": 4610
+      }
+    ],
+    "上海马戏城": [
+      {
+        "name": "贝壳海盐公寓",
+        "district": "静安区",
+        "address": "静安区共和新路3388号",
+        "layout": "单间",
+        "minRent": 3131,
+        "maxRent": 6974
+      },
+      {
+        "name": "微领地新静安中心社区",
+        "district": "静安区",
+        "address": "静安区彭浦新村街道临汾路1000弄",
+        "layout": "一居室、单间、二居室",
+        "minRent": 3579,
+        "maxRent": 5054
+      },
+      {
+        "name": "贝壳海盐公寓·灵石路店",
+        "district": "静安区",
+        "address": "静安区灵石路658号",
+        "layout": "单间",
+        "minRent": 3811,
+        "maxRent": 6123
+      }
+    ],
+    "岚皋路": [
+      {
+        "name": "普陀区铜川路2059弄12号602室等项目",
+        "district": "普陀区",
+        "address": "铜川路2059弄",
+        "layout": "一居室、二居室、三居室",
+        "minRent": 2322,
+        "maxRent": 5610
+      },
+      {
+        "name": "魔方公寓石泉路店",
+        "district": "普陀区",
+        "address": "上海市普陀区石泉路475号",
+        "layout": "一居室、二居室",
+        "minRent": 4169,
+        "maxRent": 6799
+      },
+      {
+        "name": "魔方公寓镇坪路店",
+        "district": "普陀区",
+        "address": "上海市普陀区中山北路2020号",
+        "layout": "一居室",
+        "minRent": 4680,
+        "maxRent": 6300
+      }
+    ],
+    "东方体育中心": [
+      {
+        "name": "耀华滨江公寓19-1",
+        "district": "浦东新区",
+        "address": "上海市浦东新区耀元路245弄",
+        "layout": "三居室、一居室、二居室",
+        "minRent": 3090,
+        "maxRent": 9760
+      },
+      {
+        "name": "耀华滨江公寓16-1",
+        "district": "浦东新区",
+        "address": "上海市浦东新区耀元路228弄",
+        "layout": "三居室、二居室、一居室",
+        "minRent": 3230,
+        "maxRent": 9830
+      },
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      }
+    ],
+    "杨思": [
+      {
+        "name": "耀华滨江公寓19-1",
+        "district": "浦东新区",
+        "address": "上海市浦东新区耀元路245弄",
+        "layout": "三居室、一居室、二居室",
+        "minRent": 3090,
+        "maxRent": 9760
+      },
+      {
+        "name": "耀华滨江公寓16-1",
+        "district": "浦东新区",
+        "address": "上海市浦东新区耀元路228弄",
+        "layout": "三居室、二居室、一居室",
+        "minRent": 3230,
+        "maxRent": 9830
+      },
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      }
+    ],
+    "锦江乐园": [
+      {
+        "name": "南站租赁住房",
+        "district": "徐汇区",
+        "address": "徐汇区老沪闵路333弄",
+        "layout": "一居室、二居室、三居室",
+        "minRent": 1960,
+        "maxRent": 6200
+      },
+      {
+        "name": "南站汇家",
+        "district": "徐汇区",
+        "address": "徐汇区老沪闵路385号",
+        "layout": "单间、一居室",
+        "minRent": 3222,
+        "maxRent": 7044
+      },
+      {
+        "name": "左岸曼居（贝壳新青年公寓）",
+        "district": "徐汇区",
+        "address": "上海市徐汇区老沪闵路809号",
+        "layout": "一居室",
+        "minRent": 3503,
+        "maxRent": 6091
+      }
+    ],
+    "云山路": [
+      {
+        "name": "代理经租（浦东新区）",
+        "district": "浦东新区",
+        "address": "金桥路530弄",
+        "layout": "三居室、二居室、一居室",
+        "minRent": 2286,
+        "maxRent": 8415
+      },
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      },
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      }
+    ],
+    "昌邑路": [
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      },
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      },
+      {
+        "name": "浦峻澜庭·周浦社区",
+        "district": "浦东新区",
+        "address": "上海市浦东新区关岳路8弄",
+        "layout": "一居室、二居室",
+        "minRent": 1579,
+        "maxRent": 6890
+      }
+    ],
+    "大柏树": [
+      {
+        "name": "桂客公寓大柏树店",
+        "district": "虹口区",
+        "address": "上海市虹口区曲阳路701号",
+        "layout": "一居室",
+        "minRent": 4947,
+        "maxRent": 7482
+      },
+      {
+        "name": "瀚凡乐寓",
+        "district": "虹口区",
+        "address": "逸仙路768号",
+        "layout": "单间",
+        "minRent": 1467,
+        "maxRent": 4896
+      },
+      {
+        "name": "代理经租（虹口区）",
+        "district": "虹口区",
+        "address": "曲阳路483弄等",
+        "layout": "一居室、二居室、三居室",
+        "minRent": 2988,
+        "maxRent": 7731
+      }
+    ],
+    "芦恒路": [
+      {
+        "name": "魔方公寓上海浦江芦恒路青年社区",
+        "district": "闵行区",
+        "address": "上海市闵行区浦江镇林恒路18号",
+        "layout": "一居室、二居室",
+        "minRent": 1773,
+        "maxRent": 5473
+      },
+      {
+        "name": "魔方公寓上海浦江联航路青年社区",
+        "district": "闵行区",
+        "address": "上海市闵行区浦江镇三达路537弄",
+        "layout": "一居室",
+        "minRent": 1662,
+        "maxRent": 2993
+      },
+      {
+        "name": "创客·巢（浦江）青年社区",
+        "district": "闵行区",
+        "address": "上海市闵行区康华路558弄",
+        "layout": "一居室、二居室",
+        "minRent": 1680,
+        "maxRent": 4600
+      }
+    ],
+    "华夏西路": [
+      {
+        "name": "浦东新区永泰路630弄66号1303室等项目",
+        "district": "浦东新区",
+        "address": "永泰路630弄",
+        "layout": "一居室、二居室",
+        "minRent": 2430,
+        "maxRent": 4845
+      },
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      },
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      }
+    ],
+    "中春路": [
+      {
+        "name": "国拓半隐公寓（自如寓）",
+        "district": "闵行区",
+        "address": "中春路2669号",
+        "layout": "单间、一居室",
+        "minRent": 1746,
+        "maxRent": 3056
+      },
+      {
+        "name": "闵房抱家联明村",
+        "district": "闵行区",
+        "address": "上海市闵行区中春路7228-2号",
+        "layout": "一居室、二居室",
+        "minRent": 3208,
+        "maxRent": 5128
+      },
+      {
+        "name": "莘庄工业区鑫悦阳光一期",
+        "district": "闵行区",
+        "address": "申学路430弄",
+        "layout": "三居室、二居室、一居室、单间",
+        "minRent": 959,
+        "maxRent": 5730
+      }
+    ],
+    "九亭": [
+      {
+        "name": "宿香门第公寓九亭店",
+        "district": "松江区",
+        "address": "松江区九新公路10051幢",
+        "layout": "单间",
+        "minRent": 1201,
+        "maxRent": 2484
+      },
+      {
+        "name": "柚米寓九亭中心店",
+        "district": "松江区",
+        "address": "上海市松江区九亭镇沪亭北路199弄",
+        "layout": "二居室、一居室",
+        "minRent": 2834,
+        "maxRent": 6191
+      },
+      {
+        "name": "喜富公寓",
+        "district": "松江区",
+        "address": "上海市松江区泗泾镇高技路205弄凯富科技园10号",
+        "layout": "一居室",
+        "minRent": 1724,
+        "maxRent": 2250
+      }
+    ],
+    "广兰路": [
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      },
+      {
+        "name": "创业公寓",
+        "district": "浦东新区",
+        "address": "上海市浦东新区张江镇碧波路573弄",
+        "layout": "三居室、一居室、二居室",
+        "minRent": 1998,
+        "maxRent": 7668
+      },
+      {
+        "name": "城投宽庭张江社区（二期）",
+        "district": "浦东新区",
+        "address": "宁丰路68弄",
+        "layout": "一居室、二居室",
+        "minRent": 2169,
+        "maxRent": 8658
+      }
+    ],
+    "唐镇": [
+      {
+        "name": "礼御·领现公寓",
+        "district": "浦东新区",
+        "address": "上海市浦东新区唐镇利川路89弄",
+        "layout": "一居室、二居室",
+        "minRent": 3447,
+        "maxRent": 6516
+      },
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      },
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      }
+    ],
+    "莘庄": [
+      {
+        "name": "莘庄工业区鑫悦阳光一期",
+        "district": "闵行区",
+        "address": "申学路430弄",
+        "layout": "三居室、二居室、一居室、单间",
+        "minRent": 959,
+        "maxRent": 5730
+      },
+      {
+        "name": "莘庄工业区鑫悦阳光三期",
+        "district": "闵行区",
+        "address": "春康路252弄",
+        "layout": "二居室、一居室、单间",
+        "minRent": 1000,
+        "maxRent": 5345
+      },
+      {
+        "name": "莘庄工业区鑫悦阳光二期",
+        "district": "闵行区",
+        "address": "申学路618弄",
+        "layout": "单间、一居室、三居室",
+        "minRent": 1197,
+        "maxRent": 5840
+      }
+    ],
+    "莲花路": [
+      {
+        "name": "新黄浦·筑梦城 梅陇租赁社区",
+        "district": "闵行区",
+        "address": "曙丰路100弄",
+        "layout": "一居室、二居室",
+        "minRent": 4104,
+        "maxRent": 7184
+      },
+      {
+        "name": "莘庄工业区鑫悦阳光一期",
+        "district": "闵行区",
+        "address": "申学路430弄",
+        "layout": "三居室、二居室、一居室、单间",
+        "minRent": 959,
+        "maxRent": 5730
+      },
+      {
+        "name": "莘庄工业区鑫悦阳光三期",
+        "district": "闵行区",
+        "address": "春康路252弄",
+        "layout": "二居室、一居室、单间",
+        "minRent": 1000,
+        "maxRent": 5345
+      }
+    ],
+    "御桥": [
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      },
+      {
+        "name": "浦峻澜庭·周浦社区",
+        "district": "浦东新区",
+        "address": "上海市浦东新区关岳路8弄",
+        "layout": "一居室、二居室",
+        "minRent": 1579,
+        "maxRent": 6890
+      },
+      {
+        "name": "慧智·有巢公寓社区",
+        "district": "浦东新区",
+        "address": "浦东新区沪南公路4699弄",
+        "layout": "单间、二居室、一居室",
+        "minRent": 1931,
+        "maxRent": 4000
+      }
+    ],
+    "三林": [
+      {
+        "name": "浦东新区永泰路630弄66号1303室等项目",
+        "district": "浦东新区",
+        "address": "永泰路630弄",
+        "layout": "一居室、二居室",
+        "minRent": 2430,
+        "maxRent": 4845
+      },
+      {
+        "name": "港城中环汇·领寓",
+        "district": "浦东新区",
+        "address": "浦东新区康桥路1760弄",
+        "layout": "单间、一居室",
+        "minRent": 1390,
+        "maxRent": 5190
+      },
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      }
+    ],
+    "彭浦新村": [
+      {
+        "name": "微领地新静安中心社区",
+        "district": "静安区",
+        "address": "静安区彭浦新村街道临汾路1000弄",
+        "layout": "一居室、单间、二居室",
+        "minRent": 3579,
+        "maxRent": 5054
+      },
+      {
+        "name": "家巢公寓",
+        "district": "静安区",
+        "address": "上海市静安区江场西路180号",
+        "layout": "单间",
+        "minRent": 2916,
+        "maxRent": 4486
+      },
+      {
+        "name": "来福里公寓二期",
+        "district": "静安区",
+        "address": "江场西路180号",
+        "layout": "一居室",
+        "minRent": 3347,
+        "maxRent": 3869
+      }
+    ],
+    "新江湾城": [
+      {
+        "name": "彩虹小居淞沪路店",
+        "district": "杨浦区",
+        "address": "上海市杨浦区淞沪路605号",
+        "layout": "单间",
+        "minRent": 2885,
+        "maxRent": 7291
+      },
+      {
+        "name": "可遇新江湾",
+        "district": "杨浦区",
+        "address": "杨浦区国安路758弄",
+        "layout": "单间",
+        "minRent": 4473,
+        "maxRent": 11475
+      },
+      {
+        "name": "晟光里公寓上海新江湾店",
+        "district": "杨浦区",
+        "address": "上海市杨浦区新江湾街道国霞路455号",
+        "layout": "单间",
+        "minRent": 5237,
+        "maxRent": 13895
+      }
+    ],
+    "真如": [
+      {
+        "name": "馨越公寓",
+        "district": "普陀区",
+        "address": "普陀区千阳南路99弄",
+        "layout": "一居室、二居室、单间",
+        "minRent": 2060,
+        "maxRent": 3010
+      },
+      {
+        "name": "橙子公寓(兰溪店)",
+        "district": "普陀区",
+        "address": "曹杨七村100号",
+        "layout": "一居室",
+        "minRent": 3059,
+        "maxRent": 3696
+      },
+      {
+        "name": "普陀区铜川路2059弄12号602室等项目",
+        "district": "普陀区",
+        "address": "铜川路2059弄",
+        "layout": "一居室、二居室、三居室",
+        "minRent": 2322,
+        "maxRent": 5610
+      }
+    ],
+    "江湾镇": [
+      {
+        "name": "瀚凡乐寓",
+        "district": "虹口区",
+        "address": "逸仙路768号",
+        "layout": "单间",
+        "minRent": 1467,
+        "maxRent": 4896
+      },
+      {
+        "name": "寓贤自如里",
+        "district": "虹口区",
+        "address": "上海市虹口区凉城路2289号",
+        "layout": "二居室、一居室、单间",
+        "minRent": 2435,
+        "maxRent": 6281
+      },
+      {
+        "name": "虹寓|泊寓虹口江湾店",
+        "district": "虹口区",
+        "address": "新市北路1400号",
+        "layout": "单间",
+        "minRent": 3420,
+        "maxRent": 9135
+      }
+    ],
+    "金科路": [
+      {
+        "name": "张江韦尔城家公寓",
+        "district": "浦东新区",
+        "address": "上海市龙东大道3000号",
+        "layout": "一居室",
+        "minRent": 1500,
+        "maxRent": 7000
+      },
+      {
+        "name": "创业公寓",
+        "district": "浦东新区",
+        "address": "上海市浦东新区张江镇碧波路573弄",
+        "layout": "三居室、一居室、二居室",
+        "minRent": 1998,
+        "maxRent": 7668
+      },
+      {
+        "name": "城投宽庭张江社区（二期）",
+        "district": "浦东新区",
+        "address": "宁丰路68弄",
+        "layout": "一居室、二居室",
+        "minRent": 2169,
+        "maxRent": 8658
+      }
+    ],
+    "隆德路": [
+      {
+        "name": "橙子公寓(兰溪店)",
+        "district": "普陀区",
+        "address": "曹杨七村100号",
+        "layout": "一居室",
+        "minRent": 3059,
+        "maxRent": 3696
+      },
+      {
+        "name": "西部乐巢武宁店",
+        "district": "普陀区",
+        "address": "武宁路200弄",
+        "layout": "二居室、一居室",
+        "minRent": 4927,
+        "maxRent": 9515
+      },
+      {
+        "name": "魔方公寓祁连山路店",
+        "district": "普陀区",
+        "address": "上海市普陀区绥德路601号",
+        "layout": "一居室",
+        "minRent": 1640,
+        "maxRent": 4610
+      }
+    ],
+    "昌平路": [
+      {
+        "name": "简在公寓",
+        "district": "静安区",
+        "address": "静安区康定路977号",
+        "layout": "单间",
+        "minRent": 5178,
+        "maxRent": 12743
+      },
+      {
+        "name": "同济佳苑",
+        "district": "静安区",
+        "address": "上海市静安区康定路1033号",
+        "layout": "一居室",
+        "minRent": 5408,
+        "maxRent": 6336
+      },
+      {
+        "name": "昶玖公寓",
+        "district": "静安区",
+        "address": "上海市静安区余姚路169号",
+        "layout": "单间",
+        "minRent": 6135,
+        "maxRent": 14193
+      }
+    ],
+    "南京西路": [
+      {
+        "name": "橙子公寓石门二路店",
+        "district": "静安区",
+        "address": "静安区石门二路489号",
+        "layout": "单间",
+        "minRent": 4132,
+        "maxRent": 4916
+      },
+      {
+        "name": "毛家弄",
+        "district": "静安区",
+        "address": "沪太路453弄65号",
+        "layout": "一居室",
+        "minRent": 968,
+        "maxRent": 3632
+      },
+      {
+        "name": "昌化路600弄",
+        "district": "静安区",
+        "address": "静安区昌化路600弄",
+        "layout": "一居室、二居室",
+        "minRent": 1648,
+        "maxRent": 4750
+      }
+    ],
+    "虹桥路": [
+      {
+        "name": "虹桥人才公寓（西区）",
+        "district": "长宁区",
+        "address": "上海市长宁区广虹路98弄",
+        "layout": "单间、多居室、二居室、一居室",
+        "minRent": 2418,
+        "maxRent": 9869
+      },
+      {
+        "name": "虹桥人才公寓(东区)",
+        "district": "长宁区",
+        "address": "上海市长宁区广虹路58弄",
+        "layout": "一居室、单间、二居室",
+        "minRent": 2770,
+        "maxRent": 7897
+      },
+      {
+        "name": "临客公寓·虹临居",
+        "district": "长宁区",
+        "address": "虹桥路996弄",
+        "layout": "二居室、一居室",
+        "minRent": 4386,
+        "maxRent": 5981
+      }
+    ],
+    "宜山路": [
+      {
+        "name": "白居易公寓",
+        "district": "徐汇区",
+        "address": "凯旋南路31号",
+        "layout": "一居室",
+        "minRent": 2592,
+        "maxRent": 8352
+      },
+      {
+        "name": "田林青年公寓",
+        "district": "徐汇区",
+        "address": "上海市徐汇区中山西路1788弄",
+        "layout": "一居室",
+        "minRent": 2721,
+        "maxRent": 5377
+      },
+      {
+        "name": "建信·魔方田林精英社区",
+        "district": "徐汇区",
+        "address": "徐汇区漕溪路258弄",
+        "layout": "一居室",
+        "minRent": 5166,
+        "maxRent": 8518
+      }
+    ],
+    "南翔": [
+      {
+        "name": "昱翔佳苑10号楼办公楼改建项目（小新公寓）",
+        "district": "嘉定区",
+        "address": "上海市嘉定区南翔镇德园南路111弄",
+        "layout": "单间",
+        "minRent": 2660,
+        "maxRent": 9397
+      },
+      {
+        "name": "南翔东方伟业广场（巢家公寓）",
+        "district": "嘉定区",
+        "address": "南翔镇银翔路609号东方伟业广场",
+        "layout": "单间",
+        "minRent": 4096,
+        "maxRent": 7188
+      },
+      {
+        "name": "壹间虹桥璀璨领峯",
+        "district": "嘉定区",
+        "address": "上海市嘉定区南翔镇嘉好路788弄",
+        "layout": "二居室",
+        "minRent": 3774,
+        "maxRent": 4693
+      }
+    ]
+  }
+}

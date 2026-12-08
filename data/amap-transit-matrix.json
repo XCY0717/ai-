@@ -1,0 +1,6440 @@
+{
+  "meta": {
+    "city": "上海 (021)",
+    "rushDate": "2026-12-14",
+    "rushTime": "08:30",
+    "mode": "cbd",
+    "updatedAt": "2026-12-08T06:27:47.908Z",
+    "totalPairs": 504
+  },
+  "routes": {
+    "人民广场__静安寺": {
+      "minutes": 18,
+      "walkingMeters": 528,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "人民广场__陆家嘴": {
+      "minutes": 15,
+      "walkingMeters": 410,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "人民广场__徐家汇": {
+      "minutes": 28,
+      "walkingMeters": 802,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "人民广场__漕河泾开发区": {
+      "minutes": 37,
+      "walkingMeters": 667,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "1",
+        "9"
+      ],
+      "summary": "1号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "人民广场__虹桥火车站": {
+      "minutes": 40,
+      "walkingMeters": 403,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "人民广场__五角场": {
+      "minutes": 39,
+      "walkingMeters": 794,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "8",
+        "10"
+      ],
+      "summary": "8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "人民广场__张江高科": {
+      "minutes": 32,
+      "walkingMeters": 384,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "静安寺__人民广场": {
+      "minutes": 19,
+      "walkingMeters": 528,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "静安寺__陆家嘴": {
+      "minutes": 20,
+      "walkingMeters": 340,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "静安寺__徐家汇": {
+      "minutes": 28,
+      "walkingMeters": 906,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "2",
+        "11"
+      ],
+      "summary": "2号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "静安寺__漕河泾开发区": {
+      "minutes": 39,
+      "walkingMeters": 795,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "7",
+        "9"
+      ],
+      "summary": "7号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "静安寺__虹桥火车站": {
+      "minutes": 36,
+      "walkingMeters": 333,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "静安寺__五角场": {
+      "minutes": 46,
+      "walkingMeters": 970,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "静安寺__张江高科": {
+      "minutes": 36,
+      "walkingMeters": 314,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家嘴__人民广场": {
+      "minutes": 16,
+      "walkingMeters": 410,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家嘴__静安寺": {
+      "minutes": 20,
+      "walkingMeters": 340,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家嘴__徐家汇": {
+      "minutes": 35,
+      "walkingMeters": 788,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "11"
+      ],
+      "summary": "2号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家嘴__漕河泾开发区": {
+      "minutes": 48,
+      "walkingMeters": 401,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家嘴__虹桥火车站": {
+      "minutes": 42,
+      "walkingMeters": 215,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家嘴__五角场": {
+      "minutes": 39,
+      "walkingMeters": 852,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家嘴__张江高科": {
+      "minutes": 23,
+      "walkingMeters": 196,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "徐家汇__人民广场": {
+      "minutes": 35,
+      "walkingMeters": 515,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "9",
+        "8"
+      ],
+      "summary": "9号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "徐家汇__静安寺": {
+      "minutes": 30,
+      "walkingMeters": 906,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "徐家汇__陆家嘴": {
+      "minutes": 36,
+      "walkingMeters": 788,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "徐家汇__漕河泾开发区": {
+      "minutes": 21,
+      "walkingMeters": 475,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "徐家汇__虹桥火车站": {
+      "minutes": 38,
+      "walkingMeters": 598,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "10"
+      ],
+      "summary": "11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "徐家汇__五角场": {
+      "minutes": 54,
+      "walkingMeters": 976,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "10"
+      ],
+      "summary": "11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "徐家汇__张江高科": {
+      "minutes": 48,
+      "walkingMeters": 472,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "漕河泾开发区__人民广场": {
+      "minutes": 39,
+      "walkingMeters": 667,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "9",
+        "1"
+      ],
+      "summary": "9号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "漕河泾开发区__静安寺": {
+      "minutes": 40,
+      "walkingMeters": 795,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "9",
+        "7"
+      ],
+      "summary": "9号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "漕河泾开发区__陆家嘴": {
+      "minutes": 48,
+      "walkingMeters": 401,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "漕河泾开发区__徐家汇": {
+      "minutes": 23,
+      "walkingMeters": 551,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "漕河泾开发区__虹桥火车站": {
+      "minutes": 40,
+      "walkingMeters": 552,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "漕河泾开发区__五角场": {
+      "minutes": 69,
+      "walkingMeters": 830,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "9",
+        "12",
+        "10"
+      ],
+      "summary": "9号线 → 12号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "漕河泾开发区__张江高科": {
+      "minutes": 56,
+      "walkingMeters": 375,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥火车站__人民广场": {
+      "minutes": 42,
+      "walkingMeters": 465,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥火车站__静安寺": {
+      "minutes": 36,
+      "walkingMeters": 395,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥火车站__陆家嘴": {
+      "minutes": 43,
+      "walkingMeters": 277,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥火车站__徐家汇": {
+      "minutes": 37,
+      "walkingMeters": 655,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "10",
+        "11"
+      ],
+      "summary": "10号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥火车站__漕河泾开发区": {
+      "minutes": 46,
+      "walkingMeters": 751,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥火车站__五角场": {
+      "minutes": 64,
+      "walkingMeters": 648,
+      "transfers": 0,
+      "fare": 8,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥火车站__张江高科": {
+      "minutes": 59,
+      "walkingMeters": 251,
+      "transfers": 0,
+      "fare": 8,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "五角场__人民广场": {
+      "minutes": 38,
+      "walkingMeters": 771,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "10",
+        "8"
+      ],
+      "summary": "10号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "五角场__静安寺": {
+      "minutes": 47,
+      "walkingMeters": 973,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "10",
+        "2"
+      ],
+      "summary": "10号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "五角场__陆家嘴": {
+      "minutes": 41,
+      "walkingMeters": 855,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "10",
+        "2"
+      ],
+      "summary": "10号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "五角场__徐家汇": {
+      "minutes": 53,
+      "walkingMeters": 971,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "10",
+        "11"
+      ],
+      "summary": "10号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "五角场__漕河泾开发区": {
+      "minutes": 65,
+      "walkingMeters": 888,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "10",
+        "11",
+        "9"
+      ],
+      "summary": "10号线 → 11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "五角场__虹桥火车站": {
+      "minutes": 65,
+      "walkingMeters": 586,
+      "transfers": 0,
+      "fare": 8,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "五角场__张江高科": {
+      "minutes": 57,
+      "walkingMeters": 1142,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "18",
+        "2"
+      ],
+      "summary": "18号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "张江高科__人民广场": {
+      "minutes": 31,
+      "walkingMeters": 384,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "张江高科__静安寺": {
+      "minutes": 34,
+      "walkingMeters": 314,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "张江高科__陆家嘴": {
+      "minutes": 21,
+      "walkingMeters": 196,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "张江高科__徐家汇": {
+      "minutes": 47,
+      "walkingMeters": 548,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "张江高科__漕河泾开发区": {
+      "minutes": 53,
+      "walkingMeters": 375,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "张江高科__虹桥火车站": {
+      "minutes": 56,
+      "walkingMeters": 189,
+      "transfers": 0,
+      "fare": 8,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "张江高科__五角场": {
+      "minutes": 53,
+      "walkingMeters": 826,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南浦大桥__人民广场": {
+      "minutes": 23,
+      "walkingMeters": 378,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "8"
+      ],
+      "summary": "4号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南浦大桥__静安寺": {
+      "minutes": 37,
+      "walkingMeters": 819,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "7"
+      ],
+      "summary": "4号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南浦大桥__陆家嘴": {
+      "minutes": 27,
+      "walkingMeters": 400,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南浦大桥__徐家汇": {
+      "minutes": 36,
+      "walkingMeters": 691,
+      "transfers": 2,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "7",
+        "9"
+      ],
+      "summary": "4号线 → 7号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南浦大桥__漕河泾开发区": {
+      "minutes": 38,
+      "walkingMeters": 734,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "4",
+        "9"
+      ],
+      "summary": "4号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南浦大桥__虹桥火车站": {
+      "minutes": 50,
+      "walkingMeters": 579,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "4",
+        "10"
+      ],
+      "summary": "4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南浦大桥__五角场": {
+      "minutes": 51,
+      "walkingMeters": 729,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "4",
+        "8",
+        "10"
+      ],
+      "summary": "4号线 → 8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南浦大桥__张江高科": {
+      "minutes": 35,
+      "walkingMeters": 374,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "世纪大道__人民广场": {
+      "minutes": 22,
+      "walkingMeters": 542,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "世纪大道__静安寺": {
+      "minutes": 26,
+      "walkingMeters": 472,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "世纪大道__陆家嘴": {
+      "minutes": 12,
+      "walkingMeters": 354,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "世纪大道__徐家汇": {
+      "minutes": 33,
+      "walkingMeters": 605,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "世纪大道__漕河泾开发区": {
+      "minutes": 39,
+      "walkingMeters": 432,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "世纪大道__虹桥火车站": {
+      "minutes": 48,
+      "walkingMeters": 347,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "世纪大道__五角场": {
+      "minutes": 43,
+      "walkingMeters": 874,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "4",
+        "10"
+      ],
+      "summary": "4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "世纪大道__张江高科": {
+      "minutes": 19,
+      "walkingMeters": 328,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家浜路__人民广场": {
+      "minutes": 14,
+      "walkingMeters": 319,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "8"
+      ],
+      "summary": "8号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家浜路__静安寺": {
+      "minutes": 29,
+      "walkingMeters": 645,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "8",
+        "2"
+      ],
+      "summary": "8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家浜路__陆家嘴": {
+      "minutes": 26,
+      "walkingMeters": 348,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家浜路__徐家汇": {
+      "minutes": 23,
+      "walkingMeters": 498,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家浜路__漕河泾开发区": {
+      "minutes": 29,
+      "walkingMeters": 325,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家浜路__虹桥火车站": {
+      "minutes": 44,
+      "walkingMeters": 292,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "8",
+        "10"
+      ],
+      "summary": "8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家浜路__五角场": {
+      "minutes": 42,
+      "walkingMeters": 670,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "8",
+        "10"
+      ],
+      "summary": "8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陆家浜路__张江高科": {
+      "minutes": 34,
+      "walkingMeters": 322,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "打浦桥__人民广场": {
+      "minutes": 29,
+      "walkingMeters": 486,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "9",
+        "8"
+      ],
+      "summary": "9号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "打浦桥__静安寺": {
+      "minutes": 33,
+      "walkingMeters": 863,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "9",
+        "7"
+      ],
+      "summary": "9号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "打浦桥__陆家嘴": {
+      "minutes": 34,
+      "walkingMeters": 469,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "打浦桥__徐家汇": {
+      "minutes": 22,
+      "walkingMeters": 619,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "打浦桥__漕河泾开发区": {
+      "minutes": 28,
+      "walkingMeters": 446,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "打浦桥__虹桥火车站": {
+      "minutes": 50,
+      "walkingMeters": 583,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "9",
+        "11",
+        "10"
+      ],
+      "summary": "9号线 → 11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "打浦桥__五角场": {
+      "minutes": 57,
+      "walkingMeters": 837,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "9",
+        "8",
+        "10"
+      ],
+      "summary": "9号线 → 8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "打浦桥__张江高科": {
+      "minutes": 42,
+      "walkingMeters": 443,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陕西南路__人民广场": {
+      "minutes": 17,
+      "walkingMeters": 492,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陕西南路__静安寺": {
+      "minutes": 23,
+      "walkingMeters": 768,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "12",
+        "2"
+      ],
+      "summary": "12号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陕西南路__陆家嘴": {
+      "minutes": 25,
+      "walkingMeters": 650,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "12",
+        "2"
+      ],
+      "summary": "12号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陕西南路__徐家汇": {
+      "minutes": 24,
+      "walkingMeters": 748,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "10",
+        "11"
+      ],
+      "summary": "10号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陕西南路__漕河泾开发区": {
+      "minutes": 33,
+      "walkingMeters": 453,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "12",
+        "9"
+      ],
+      "summary": "12号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陕西南路__虹桥火车站": {
+      "minutes": 35,
+      "walkingMeters": 363,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陕西南路__五角场": {
+      "minutes": 43,
+      "walkingMeters": 741,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "陕西南路__张江高科": {
+      "minutes": 41,
+      "walkingMeters": 624,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "12",
+        "2"
+      ],
+      "summary": "12号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中山公园__人民广场": {
+      "minutes": 23,
+      "walkingMeters": 539,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中山公园__静安寺": {
+      "minutes": 18,
+      "walkingMeters": 469,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中山公园__陆家嘴": {
+      "minutes": 25,
+      "walkingMeters": 351,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中山公园__徐家汇": {
+      "minutes": 27,
+      "walkingMeters": 917,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "2",
+        "11"
+      ],
+      "summary": "2号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中山公园__漕河泾开发区": {
+      "minutes": 32,
+      "walkingMeters": 708,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "9"
+      ],
+      "summary": "4号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中山公园__虹桥火车站": {
+      "minutes": 29,
+      "walkingMeters": 344,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中山公园__五角场": {
+      "minutes": 51,
+      "walkingMeters": 981,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中山公园__张江高科": {
+      "minutes": 41,
+      "walkingMeters": 325,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江苏路__人民广场": {
+      "minutes": 22,
+      "walkingMeters": 588,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江苏路__静安寺": {
+      "minutes": 17,
+      "walkingMeters": 518,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江苏路__陆家嘴": {
+      "minutes": 23,
+      "walkingMeters": 400,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江苏路__徐家汇": {
+      "minutes": 18,
+      "walkingMeters": 634,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "11"
+      ],
+      "summary": "11号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江苏路__漕河泾开发区": {
+      "minutes": 29,
+      "walkingMeters": 551,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "11",
+        "9"
+      ],
+      "summary": "11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江苏路__虹桥火车站": {
+      "minutes": 33,
+      "walkingMeters": 393,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江苏路__五角场": {
+      "minutes": 50,
+      "walkingMeters": 1030,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江苏路__张江高科": {
+      "minutes": 40,
+      "walkingMeters": 374,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "汉中路__人民广场": {
+      "minutes": 11,
+      "walkingMeters": 281,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "汉中路__静安寺": {
+      "minutes": 26,
+      "walkingMeters": 623,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "汉中路__陆家嘴": {
+      "minutes": 24,
+      "walkingMeters": 505,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "汉中路__徐家汇": {
+      "minutes": 32,
+      "walkingMeters": 809,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "汉中路__漕河泾开发区": {
+      "minutes": 41,
+      "walkingMeters": 674,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "1",
+        "9"
+      ],
+      "summary": "1号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "汉中路__虹桥火车站": {
+      "minutes": 46,
+      "walkingMeters": 583,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "12",
+        "10"
+      ],
+      "summary": "12号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "汉中路__五角场": {
+      "minutes": 42,
+      "walkingMeters": 896,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "12",
+        "10"
+      ],
+      "summary": "12号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "汉中路__张江高科": {
+      "minutes": 40,
+      "walkingMeters": 479,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "镇坪路__人民广场": {
+      "minutes": 30,
+      "walkingMeters": 503,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "7",
+        "1"
+      ],
+      "summary": "7号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "镇坪路__静安寺": {
+      "minutes": 22,
+      "walkingMeters": 667,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "7"
+      ],
+      "summary": "7号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "镇坪路__陆家嘴": {
+      "minutes": 32,
+      "walkingMeters": 570,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "7",
+        "2"
+      ],
+      "summary": "7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "镇坪路__徐家汇": {
+      "minutes": 31,
+      "walkingMeters": 539,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "7",
+        "9"
+      ],
+      "summary": "7号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "镇坪路__漕河泾开发区": {
+      "minutes": 38,
+      "walkingMeters": 366,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "7",
+        "9"
+      ],
+      "summary": "7号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "镇坪路__虹桥火车站": {
+      "minutes": 47,
+      "walkingMeters": 563,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "7",
+        "2"
+      ],
+      "summary": "7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "镇坪路__五角场": {
+      "minutes": 49,
+      "walkingMeters": 1174,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "4",
+        "10"
+      ],
+      "summary": "4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "镇坪路__张江高科": {
+      "minutes": 48,
+      "walkingMeters": 544,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "7",
+        "2"
+      ],
+      "summary": "7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "老西门__人民广场": {
+      "minutes": 13,
+      "walkingMeters": 413,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "8"
+      ],
+      "summary": "8号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "老西门__静安寺": {
+      "minutes": 28,
+      "walkingMeters": 739,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "8",
+        "2"
+      ],
+      "summary": "8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "老西门__陆家嘴": {
+      "minutes": 24,
+      "walkingMeters": 628,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "10",
+        "2"
+      ],
+      "summary": "10号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "老西门__徐家汇": {
+      "minutes": 28,
+      "walkingMeters": 744,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "10",
+        "11"
+      ],
+      "summary": "10号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "老西门__漕河泾开发区": {
+      "minutes": 38,
+      "walkingMeters": 465,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "8",
+        "9"
+      ],
+      "summary": "8号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "老西门__虹桥火车站": {
+      "minutes": 39,
+      "walkingMeters": 359,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "老西门__五角场": {
+      "minutes": 37,
+      "walkingMeters": 737,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "老西门__张江高科": {
+      "minutes": 41,
+      "walkingMeters": 602,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "10",
+        "2"
+      ],
+      "summary": "10号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大木桥路__人民广场": {
+      "minutes": 25,
+      "walkingMeters": 309,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "8"
+      ],
+      "summary": "4号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大木桥路__静安寺": {
+      "minutes": 29,
+      "walkingMeters": 750,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "7"
+      ],
+      "summary": "4号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大木桥路__陆家嘴": {
+      "minutes": 31,
+      "walkingMeters": 680,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "12",
+        "2"
+      ],
+      "summary": "12号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大木桥路__徐家汇": {
+      "minutes": 28,
+      "walkingMeters": 656,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "12",
+        "9"
+      ],
+      "summary": "12号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大木桥路__漕河泾开发区": {
+      "minutes": 30,
+      "walkingMeters": 665,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "9"
+      ],
+      "summary": "4号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大木桥路__虹桥火车站": {
+      "minutes": 42,
+      "walkingMeters": 510,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "4",
+        "10"
+      ],
+      "summary": "4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大木桥路__五角场": {
+      "minutes": 50,
+      "walkingMeters": 757,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "12",
+        "10"
+      ],
+      "summary": "12号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大木桥路__张江高科": {
+      "minutes": 40,
+      "walkingMeters": 305,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海体育馆__人民广场": {
+      "minutes": 23,
+      "walkingMeters": 415,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海体育馆__静安寺": {
+      "minutes": 31,
+      "walkingMeters": 1066,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "1",
+        "7"
+      ],
+      "summary": "1号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海体育馆__陆家嘴": {
+      "minutes": 33,
+      "walkingMeters": 639,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海体育馆__徐家汇": {
+      "minutes": 20,
+      "walkingMeters": 399,
+      "transfers": 0,
+      "fare": 2,
+      "linesUsed": [],
+      "summary": "高德公交/步行直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海体育馆__漕河泾开发区": {
+      "minutes": 24,
+      "walkingMeters": 695,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "9"
+      ],
+      "summary": "4号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海体育馆__虹桥火车站": {
+      "minutes": 36,
+      "walkingMeters": 540,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "4",
+        "10"
+      ],
+      "summary": "4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海体育馆__五角场": {
+      "minutes": 57,
+      "walkingMeters": 1063,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "10"
+      ],
+      "summary": "1号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海体育馆__张江高科": {
+      "minutes": 47,
+      "walkingMeters": 335,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "北新泾__人民广场": {
+      "minutes": 28,
+      "walkingMeters": 438,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "北新泾__静安寺": {
+      "minutes": 23,
+      "walkingMeters": 368,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "北新泾__陆家嘴": {
+      "minutes": 30,
+      "walkingMeters": 250,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "北新泾__徐家汇": {
+      "minutes": 32,
+      "walkingMeters": 816,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "11"
+      ],
+      "summary": "2号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "北新泾__漕河泾开发区": {
+      "minutes": 43,
+      "walkingMeters": 733,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "11",
+        "9"
+      ],
+      "summary": "2号线 → 11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "北新泾__虹桥火车站": {
+      "minutes": 18,
+      "walkingMeters": 243,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "北新泾__五角场": {
+      "minutes": 56,
+      "walkingMeters": 880,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "北新泾__张江高科": {
+      "minutes": 46,
+      "walkingMeters": 224,
+      "transfers": 0,
+      "fare": 8,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "淞虹路__人民广场": {
+      "minutes": 32,
+      "walkingMeters": 435,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "淞虹路__静安寺": {
+      "minutes": 27,
+      "walkingMeters": 365,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "淞虹路__陆家嘴": {
+      "minutes": 34,
+      "walkingMeters": 247,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "淞虹路__徐家汇": {
+      "minutes": 36,
+      "walkingMeters": 813,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "11"
+      ],
+      "summary": "2号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "淞虹路__漕河泾开发区": {
+      "minutes": 47,
+      "walkingMeters": 730,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "11",
+        "9"
+      ],
+      "summary": "2号线 → 11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "淞虹路__虹桥火车站": {
+      "minutes": 16,
+      "walkingMeters": 240,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "淞虹路__五角场": {
+      "minutes": 60,
+      "walkingMeters": 877,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "淞虹路__张江高科": {
+      "minutes": 50,
+      "walkingMeters": 221,
+      "transfers": 0,
+      "fare": 8,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "威宁路__人民广场": {
+      "minutes": 28,
+      "walkingMeters": 546,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "威宁路__静安寺": {
+      "minutes": 23,
+      "walkingMeters": 476,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "威宁路__陆家嘴": {
+      "minutes": 29,
+      "walkingMeters": 358,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "威宁路__徐家汇": {
+      "minutes": 31,
+      "walkingMeters": 924,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "2",
+        "11"
+      ],
+      "summary": "2号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "威宁路__漕河泾开发区": {
+      "minutes": 43,
+      "walkingMeters": 841,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "11",
+        "9"
+      ],
+      "summary": "2号线 → 11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "威宁路__虹桥火车站": {
+      "minutes": 22,
+      "walkingMeters": 351,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "威宁路__五角场": {
+      "minutes": 55,
+      "walkingMeters": 988,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "威宁路__张江高科": {
+      "minutes": 46,
+      "walkingMeters": 332,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金沙江路__人民广场": {
+      "minutes": 29,
+      "walkingMeters": 734,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "3",
+        "2"
+      ],
+      "summary": "3号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金沙江路__静安寺": {
+      "minutes": 23,
+      "walkingMeters": 664,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "3",
+        "2"
+      ],
+      "summary": "3号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金沙江路__陆家嘴": {
+      "minutes": 30,
+      "walkingMeters": 546,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "3",
+        "2"
+      ],
+      "summary": "3号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金沙江路__徐家汇": {
+      "minutes": 26,
+      "walkingMeters": 641,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "13",
+        "11"
+      ],
+      "summary": "13号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金沙江路__漕河泾开发区": {
+      "minutes": 32,
+      "walkingMeters": 682,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "4",
+        "9"
+      ],
+      "summary": "4号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金沙江路__虹桥火车站": {
+      "minutes": 35,
+      "walkingMeters": 539,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "3",
+        "2"
+      ],
+      "summary": "3号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金沙江路__五角场": {
+      "minutes": 46,
+      "walkingMeters": 728,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "4",
+        "10"
+      ],
+      "summary": "4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "同济大学__静安寺": {
+      "minutes": 37,
+      "walkingMeters": 620,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "10",
+        "2"
+      ],
+      "summary": "10号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "同济大学__徐家汇": {
+      "minutes": 43,
+      "walkingMeters": 618,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "10",
+        "11"
+      ],
+      "summary": "10号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "同济大学__漕河泾开发区": {
+      "minutes": 54,
+      "walkingMeters": 535,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "10",
+        "11",
+        "9"
+      ],
+      "summary": "10号线 → 11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "同济大学__虹桥火车站": {
+      "minutes": 54,
+      "walkingMeters": 233,
+      "transfers": 0,
+      "fare": 8,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "同济大学__五角场": {
+      "minutes": 18,
+      "walkingMeters": 611,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "同济大学__张江高科": {
+      "minutes": 47,
+      "walkingMeters": 476,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "10",
+        "2"
+      ],
+      "summary": "10号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "曲阳路__人民广场": {
+      "minutes": 20,
+      "walkingMeters": 390,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "8"
+      ],
+      "summary": "8号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "曲阳路__静安寺": {
+      "minutes": 35,
+      "walkingMeters": 716,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "8",
+        "2"
+      ],
+      "summary": "8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "曲阳路__陆家嘴": {
+      "minutes": 33,
+      "walkingMeters": 598,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "8",
+        "2"
+      ],
+      "summary": "8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "曲阳路__徐家汇": {
+      "minutes": 45,
+      "walkingMeters": 991,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "8",
+        "1"
+      ],
+      "summary": "8号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "曲阳路__漕河泾开发区": {
+      "minutes": 52,
+      "walkingMeters": 442,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "8",
+        "9"
+      ],
+      "summary": "8号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "曲阳路__虹桥火车站": {
+      "minutes": 57,
+      "walkingMeters": 591,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "8",
+        "2"
+      ],
+      "summary": "8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "曲阳路__五角场": {
+      "minutes": 27,
+      "walkingMeters": 818,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "8",
+        "10"
+      ],
+      "summary": "8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "曲阳路__张江高科": {
+      "minutes": 49,
+      "walkingMeters": 572,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "8",
+        "2"
+      ],
+      "summary": "8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "赤峰路__人民广场": {
+      "minutes": 29,
+      "walkingMeters": 784,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "3",
+        "8"
+      ],
+      "summary": "3号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "赤峰路__静安寺": {
+      "minutes": 43,
+      "walkingMeters": 1110,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "3",
+        "8",
+        "2"
+      ],
+      "summary": "3号线 → 8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "赤峰路__陆家嘴": {
+      "minutes": 41,
+      "walkingMeters": 992,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "3",
+        "8",
+        "2"
+      ],
+      "summary": "3号线 → 8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "赤峰路__徐家汇": {
+      "minutes": 46,
+      "walkingMeters": 818,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "3",
+        "11"
+      ],
+      "summary": "3号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "赤峰路__漕河泾开发区": {
+      "minutes": 56,
+      "walkingMeters": 784,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "9"
+      ],
+      "summary": "3号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "赤峰路__虹桥火车站": {
+      "minutes": 59,
+      "walkingMeters": 682,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "2"
+      ],
+      "summary": "3号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "赤峰路__五角场": {
+      "minutes": 28,
+      "walkingMeters": 573,
+      "transfers": 0,
+      "fare": 2,
+      "linesUsed": [],
+      "summary": "高德公交/步行直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "赤峰路__张江高科": {
+      "minutes": 52,
+      "walkingMeters": 570,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "4",
+        "2"
+      ],
+      "summary": "3号线 → 4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "临平路__人民广场": {
+      "minutes": 36,
+      "walkingMeters": 678,
+      "transfers": 2,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "12",
+        "8"
+      ],
+      "summary": "4号线 → 12号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "临平路__静安寺": {
+      "minutes": 41,
+      "walkingMeters": 668,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "临平路__陆家嘴": {
+      "minutes": 28,
+      "walkingMeters": 550,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "临平路__徐家汇": {
+      "minutes": 47,
+      "walkingMeters": 877,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "4",
+        "11"
+      ],
+      "summary": "4号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "临平路__漕河泾开发区": {
+      "minutes": 55,
+      "walkingMeters": 884,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "4",
+        "9"
+      ],
+      "summary": "4号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "临平路__虹桥火车站": {
+      "minutes": 59,
+      "walkingMeters": 741,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "临平路__五角场": {
+      "minutes": 34,
+      "walkingMeters": 930,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "10"
+      ],
+      "summary": "4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "临平路__张江高科": {
+      "minutes": 35,
+      "walkingMeters": 524,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "龙阳路__人民广场": {
+      "minutes": 27,
+      "walkingMeters": 359,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "龙阳路__静安寺": {
+      "minutes": 30,
+      "walkingMeters": 289,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "龙阳路__陆家嘴": {
+      "minutes": 17,
+      "walkingMeters": 171,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "龙阳路__徐家汇": {
+      "minutes": 43,
+      "walkingMeters": 523,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "龙阳路__漕河泾开发区": {
+      "minutes": 49,
+      "walkingMeters": 350,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "龙阳路__虹桥火车站": {
+      "minutes": 52,
+      "walkingMeters": 164,
+      "transfers": 0,
+      "fare": 8,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "龙阳路__五角场": {
+      "minutes": 49,
+      "walkingMeters": 801,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "龙阳路__张江高科": {
+      "minutes": 9,
+      "walkingMeters": 145,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海科技馆__人民广场": {
+      "minutes": 25,
+      "walkingMeters": 523,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海科技馆__静安寺": {
+      "minutes": 29,
+      "walkingMeters": 453,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海科技馆__陆家嘴": {
+      "minutes": 15,
+      "walkingMeters": 335,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海科技馆__徐家汇": {
+      "minutes": 41,
+      "walkingMeters": 687,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海科技馆__漕河泾开发区": {
+      "minutes": 48,
+      "walkingMeters": 514,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海科技馆__虹桥火车站": {
+      "minutes": 51,
+      "walkingMeters": 328,
+      "transfers": 0,
+      "fare": 8,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海科技馆__五角场": {
+      "minutes": 47,
+      "walkingMeters": 965,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海科技馆__张江高科": {
+      "minutes": 17,
+      "walkingMeters": 309,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "石龙路__人民广场": {
+      "minutes": 32,
+      "walkingMeters": 432,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "3",
+        "1"
+      ],
+      "summary": "3号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "石龙路__静安寺": {
+      "minutes": 39,
+      "walkingMeters": 618,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "3",
+        "2"
+      ],
+      "summary": "3号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "石龙路__陆家嘴": {
+      "minutes": 42,
+      "walkingMeters": 656,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "3",
+        "1",
+        "2"
+      ],
+      "summary": "3号线 → 1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "石龙路__徐家汇": {
+      "minutes": 30,
+      "walkingMeters": 960,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "3",
+        "1"
+      ],
+      "summary": "3号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "石龙路__漕河泾开发区": {
+      "minutes": 32,
+      "walkingMeters": 706,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "3",
+        "9"
+      ],
+      "summary": "3号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "石龙路__虹桥火车站": {
+      "minutes": 42,
+      "walkingMeters": 481,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "3",
+        "10"
+      ],
+      "summary": "3号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "石龙路__五角场": {
+      "minutes": 64,
+      "walkingMeters": 859,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "10"
+      ],
+      "summary": "3号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "石龙路__张江高科": {
+      "minutes": 58,
+      "walkingMeters": 630,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "1",
+        "2"
+      ],
+      "summary": "3号线 → 1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海南站__人民广场": {
+      "minutes": 29,
+      "walkingMeters": 431,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海南站__静安寺": {
+      "minutes": 37,
+      "walkingMeters": 1082,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "1",
+        "7"
+      ],
+      "summary": "1号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海南站__陆家嘴": {
+      "minutes": 39,
+      "walkingMeters": 655,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海南站__徐家汇": {
+      "minutes": 27,
+      "walkingMeters": 959,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海南站__漕河泾开发区": {
+      "minutes": 35,
+      "walkingMeters": 824,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "1",
+        "9"
+      ],
+      "summary": "1号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海南站__虹桥火车站": {
+      "minutes": 52,
+      "walkingMeters": 941,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "3",
+        "10"
+      ],
+      "summary": "3号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海南站__五角场": {
+      "minutes": 62,
+      "walkingMeters": 1079,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "10"
+      ],
+      "summary": "1号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海南站__张江高科": {
+      "minutes": 55,
+      "walkingMeters": 629,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "桂林路__人民广场": {
+      "minutes": 34,
+      "walkingMeters": 576,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "9",
+        "1"
+      ],
+      "summary": "9号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "桂林路__静安寺": {
+      "minutes": 35,
+      "walkingMeters": 704,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "9",
+        "7"
+      ],
+      "summary": "9号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "桂林路__陆家嘴": {
+      "minutes": 43,
+      "walkingMeters": 310,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "桂林路__徐家汇": {
+      "minutes": 18,
+      "walkingMeters": 460,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "桂林路__漕河泾开发区": {
+      "minutes": 11,
+      "walkingMeters": 287,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "桂林路__虹桥火车站": {
+      "minutes": 45,
+      "walkingMeters": 989,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "桂林路__五角场": {
+      "minutes": 65,
+      "walkingMeters": 678,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "9",
+        "8",
+        "10"
+      ],
+      "summary": "9号线 → 8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "桂林路__张江高科": {
+      "minutes": 51,
+      "walkingMeters": 284,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "娄山关路__人民广场": {
+      "minutes": 24,
+      "walkingMeters": 431,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "娄山关路__静安寺": {
+      "minutes": 18,
+      "walkingMeters": 361,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "娄山关路__陆家嘴": {
+      "minutes": 25,
+      "walkingMeters": 243,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "娄山关路__徐家汇": {
+      "minutes": 27,
+      "walkingMeters": 809,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "2",
+        "11"
+      ],
+      "summary": "2号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "娄山关路__漕河泾开发区": {
+      "minutes": 38,
+      "walkingMeters": 726,
+      "transfers": 2,
+      "fare": 4,
+      "linesUsed": [
+        "2",
+        "11",
+        "9"
+      ],
+      "summary": "2号线 → 11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "娄山关路__虹桥火车站": {
+      "minutes": 24,
+      "walkingMeters": 236,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "娄山关路__五角场": {
+      "minutes": 51,
+      "walkingMeters": 873,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "娄山关路__张江高科": {
+      "minutes": 41,
+      "walkingMeters": 217,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "长风公园__人民广场": {
+      "minutes": 43,
+      "walkingMeters": 1443,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "15",
+        "2"
+      ],
+      "summary": "15号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "长风公园__静安寺": {
+      "minutes": 38,
+      "walkingMeters": 1373,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "15",
+        "2"
+      ],
+      "summary": "15号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "长风公园__陆家嘴": {
+      "minutes": 44,
+      "walkingMeters": 1255,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "15",
+        "2"
+      ],
+      "summary": "15号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "长风公园__徐家汇": {
+      "minutes": 40,
+      "walkingMeters": 1354,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "13",
+        "11"
+      ],
+      "summary": "13号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "长风公园__漕河泾开发区": {
+      "minutes": 40,
+      "walkingMeters": 1161,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "15",
+        "9"
+      ],
+      "summary": "15号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "长风公园__虹桥火车站": {
+      "minutes": 43,
+      "walkingMeters": 1248,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "15",
+        "2"
+      ],
+      "summary": "15号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "长风公园__五角场": {
+      "minutes": 71,
+      "walkingMeters": 1507,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "13",
+        "12",
+        "10"
+      ],
+      "summary": "13号线 → 12号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "长风公园__张江高科": {
+      "minutes": 61,
+      "walkingMeters": 1229,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "15",
+        "2"
+      ],
+      "summary": "15号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海马戏城__人民广场": {
+      "minutes": 19,
+      "walkingMeters": 304,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海马戏城__静安寺": {
+      "minutes": 34,
+      "walkingMeters": 646,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海马戏城__陆家嘴": {
+      "minutes": 32,
+      "walkingMeters": 528,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海马戏城__徐家汇": {
+      "minutes": 40,
+      "walkingMeters": 832,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海马戏城__漕河泾开发区": {
+      "minutes": 50,
+      "walkingMeters": 697,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "9"
+      ],
+      "summary": "1号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海马戏城__虹桥火车站": {
+      "minutes": 56,
+      "walkingMeters": 521,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海马戏城__五角场": {
+      "minutes": 51,
+      "walkingMeters": 935,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "1",
+        "12",
+        "10"
+      ],
+      "summary": "1号线 → 12号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "上海马戏城__张江高科": {
+      "minutes": 49,
+      "walkingMeters": 502,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "岚皋路__人民广场": {
+      "minutes": 32,
+      "walkingMeters": 485,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "7",
+        "1"
+      ],
+      "summary": "7号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "岚皋路__静安寺": {
+      "minutes": 24,
+      "walkingMeters": 649,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "7"
+      ],
+      "summary": "7号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "岚皋路__陆家嘴": {
+      "minutes": 34,
+      "walkingMeters": 552,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "7",
+        "2"
+      ],
+      "summary": "7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "岚皋路__徐家汇": {
+      "minutes": 33,
+      "walkingMeters": 521,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "7",
+        "9"
+      ],
+      "summary": "7号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "岚皋路__漕河泾开发区": {
+      "minutes": 40,
+      "walkingMeters": 348,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "7",
+        "9"
+      ],
+      "summary": "7号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "岚皋路__虹桥火车站": {
+      "minutes": 49,
+      "walkingMeters": 545,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "7",
+        "2"
+      ],
+      "summary": "7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "岚皋路__五角场": {
+      "minutes": 54,
+      "walkingMeters": 1017,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "7",
+        "4",
+        "10"
+      ],
+      "summary": "7号线 → 4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "岚皋路__张江高科": {
+      "minutes": 50,
+      "walkingMeters": 526,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "7",
+        "2"
+      ],
+      "summary": "7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "东方体育中心__人民广场": {
+      "minutes": 25,
+      "walkingMeters": 251,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "8"
+      ],
+      "summary": "8号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "东方体育中心__静安寺": {
+      "minutes": 37,
+      "walkingMeters": 571,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "东方体育中心__陆家嘴": {
+      "minutes": 39,
+      "walkingMeters": 459,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "8",
+        "2"
+      ],
+      "summary": "8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "东方体育中心__徐家汇": {
+      "minutes": 23,
+      "walkingMeters": 471,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "11"
+      ],
+      "summary": "11号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "东方体育中心__漕河泾开发区": {
+      "minutes": 34,
+      "walkingMeters": 388,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "11",
+        "9"
+      ],
+      "summary": "11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "东方体育中心__虹桥火车站": {
+      "minutes": 45,
+      "walkingMeters": 263,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "11",
+        "10"
+      ],
+      "summary": "11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "东方体育中心__五角场": {
+      "minutes": 53,
+      "walkingMeters": 602,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "8",
+        "10"
+      ],
+      "summary": "8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "东方体育中心__张江高科": {
+      "minutes": 41,
+      "walkingMeters": 468,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "8",
+        "7",
+        "2"
+      ],
+      "summary": "8号线 → 7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "杨思__人民广场": {
+      "minutes": 30,
+      "walkingMeters": 622,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "8"
+      ],
+      "summary": "8号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "杨思__静安寺": {
+      "minutes": 45,
+      "walkingMeters": 1075,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "8",
+        "7"
+      ],
+      "summary": "8号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "杨思__陆家嘴": {
+      "minutes": 43,
+      "walkingMeters": 830,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "8",
+        "2"
+      ],
+      "summary": "8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "杨思__徐家汇": {
+      "minutes": 38,
+      "walkingMeters": 928,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "8",
+        "11"
+      ],
+      "summary": "8号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "杨思__漕河泾开发区": {
+      "minutes": 48,
+      "walkingMeters": 845,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "8",
+        "11",
+        "9"
+      ],
+      "summary": "8号线 → 11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "杨思__虹桥火车站": {
+      "minutes": 61,
+      "walkingMeters": 595,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "8",
+        "10"
+      ],
+      "summary": "8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "杨思__五角场": {
+      "minutes": 58,
+      "walkingMeters": 973,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "8",
+        "10"
+      ],
+      "summary": "8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "杨思__张江高科": {
+      "minutes": 46,
+      "walkingMeters": 839,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "8",
+        "7",
+        "2"
+      ],
+      "summary": "8号线 → 7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "锦江乐园__人民广场": {
+      "minutes": 27,
+      "walkingMeters": 163,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "锦江乐园__静安寺": {
+      "minutes": 35,
+      "walkingMeters": 814,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "1",
+        "7"
+      ],
+      "summary": "1号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "锦江乐园__陆家嘴": {
+      "minutes": 37,
+      "walkingMeters": 387,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "锦江乐园__徐家汇": {
+      "minutes": 25,
+      "walkingMeters": 691,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "锦江乐园__漕河泾开发区": {
+      "minutes": 33,
+      "walkingMeters": 556,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "1",
+        "9"
+      ],
+      "summary": "1号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "锦江乐园__虹桥火车站": {
+      "minutes": 52,
+      "walkingMeters": 433,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "10"
+      ],
+      "summary": "1号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "锦江乐园__五角场": {
+      "minutes": 60,
+      "walkingMeters": 811,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "10"
+      ],
+      "summary": "1号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "锦江乐园__张江高科": {
+      "minutes": 53,
+      "walkingMeters": 361,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "云山路__人民广场": {
+      "minutes": 37,
+      "walkingMeters": 539,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "6",
+        "2"
+      ],
+      "summary": "6号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "云山路__静安寺": {
+      "minutes": 40,
+      "walkingMeters": 469,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "6",
+        "2"
+      ],
+      "summary": "6号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "云山路__陆家嘴": {
+      "minutes": 27,
+      "walkingMeters": 351,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "6",
+        "2"
+      ],
+      "summary": "6号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "云山路__徐家汇": {
+      "minutes": 48,
+      "walkingMeters": 540,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "6",
+        "9"
+      ],
+      "summary": "6号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "云山路__漕河泾开发区": {
+      "minutes": 54,
+      "walkingMeters": 367,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "6",
+        "9"
+      ],
+      "summary": "6号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "云山路__虹桥火车站": {
+      "minutes": 62,
+      "walkingMeters": 344,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "6",
+        "2"
+      ],
+      "summary": "6号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "云山路__五角场": {
+      "minutes": 50,
+      "walkingMeters": 998,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "14",
+        "18",
+        "10"
+      ],
+      "summary": "14号线 → 18号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "云山路__张江高科": {
+      "minutes": 34,
+      "walkingMeters": 325,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "6",
+        "2"
+      ],
+      "summary": "6号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌邑路__人民广场": {
+      "minutes": 33,
+      "walkingMeters": 860,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "14",
+        "8"
+      ],
+      "summary": "14号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌邑路__静安寺": {
+      "minutes": 39,
+      "walkingMeters": 899,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "14"
+      ],
+      "summary": "14号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌邑路__陆家嘴": {
+      "minutes": 25,
+      "walkingMeters": 650,
+      "transfers": 0,
+      "fare": 2,
+      "linesUsed": [],
+      "summary": "高德公交/步行直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌邑路__徐家汇": {
+      "minutes": 51,
+      "walkingMeters": 1400,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "14",
+        "1"
+      ],
+      "summary": "14号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌邑路__漕河泾开发区": {
+      "minutes": 60,
+      "walkingMeters": 1265,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "14",
+        "1",
+        "9"
+      ],
+      "summary": "14号线 → 1号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌邑路__虹桥火车站": {
+      "minutes": 63,
+      "walkingMeters": 1002,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "14",
+        "10"
+      ],
+      "summary": "14号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌邑路__五角场": {
+      "minutes": 49,
+      "walkingMeters": 1206,
+      "transfers": 2,
+      "fare": 4,
+      "linesUsed": [
+        "14",
+        "18",
+        "10"
+      ],
+      "summary": "14号线 → 18号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌邑路__张江高科": {
+      "minutes": 41,
+      "walkingMeters": 808,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "14",
+        "4",
+        "2"
+      ],
+      "summary": "14号线 → 4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大柏树__人民广场": {
+      "minutes": 28,
+      "walkingMeters": 653,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "3",
+        "8"
+      ],
+      "summary": "3号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大柏树__静安寺": {
+      "minutes": 42,
+      "walkingMeters": 979,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "3",
+        "8",
+        "2"
+      ],
+      "summary": "3号线 → 8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大柏树__陆家嘴": {
+      "minutes": 40,
+      "walkingMeters": 861,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "3",
+        "8",
+        "2"
+      ],
+      "summary": "3号线 → 8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大柏树__徐家汇": {
+      "minutes": 46,
+      "walkingMeters": 687,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "3",
+        "11"
+      ],
+      "summary": "3号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大柏树__漕河泾开发区": {
+      "minutes": 56,
+      "walkingMeters": 653,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "9"
+      ],
+      "summary": "3号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大柏树__虹桥火车站": {
+      "minutes": 58,
+      "walkingMeters": 551,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "3",
+        "2"
+      ],
+      "summary": "3号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大柏树__五角场": {
+      "minutes": 25,
+      "walkingMeters": 515,
+      "transfers": 0,
+      "fare": 2,
+      "linesUsed": [],
+      "summary": "高德公交/步行直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "大柏树__张江高科": {
+      "minutes": 52,
+      "walkingMeters": 439,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "4",
+        "2"
+      ],
+      "summary": "3号线 → 4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "芦恒路__人民广场": {
+      "minutes": 35,
+      "walkingMeters": 369,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "8"
+      ],
+      "summary": "8号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "芦恒路__静安寺": {
+      "minutes": 50,
+      "walkingMeters": 822,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "8",
+        "7"
+      ],
+      "summary": "8号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "芦恒路__陆家嘴": {
+      "minutes": 48,
+      "walkingMeters": 577,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "8",
+        "2"
+      ],
+      "summary": "8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "芦恒路__徐家汇": {
+      "minutes": 37,
+      "walkingMeters": 675,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "8",
+        "11"
+      ],
+      "summary": "8号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "芦恒路__漕河泾开发区": {
+      "minutes": 48,
+      "walkingMeters": 592,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "8",
+        "11",
+        "9"
+      ],
+      "summary": "8号线 → 11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "芦恒路__虹桥火车站": {
+      "minutes": 58,
+      "walkingMeters": 2066,
+      "transfers": 0,
+      "fare": 11,
+      "linesUsed": [],
+      "summary": "高德公交/步行直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "芦恒路__五角场": {
+      "minutes": 63,
+      "walkingMeters": 720,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "8",
+        "10"
+      ],
+      "summary": "8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "芦恒路__张江高科": {
+      "minutes": 51,
+      "walkingMeters": 586,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "8",
+        "7",
+        "2"
+      ],
+      "summary": "8号线 → 7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "华夏西路__人民广场": {
+      "minutes": 38,
+      "walkingMeters": 315,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "6",
+        "8"
+      ],
+      "summary": "6号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "华夏西路__静安寺": {
+      "minutes": 46,
+      "walkingMeters": 569,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "6",
+        "11",
+        "2"
+      ],
+      "summary": "6号线 → 11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "华夏西路__陆家嘴": {
+      "minutes": 34,
+      "walkingMeters": 247,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "6",
+        "2"
+      ],
+      "summary": "6号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "华夏西路__徐家汇": {
+      "minutes": 32,
+      "walkingMeters": 469,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "6",
+        "11"
+      ],
+      "summary": "6号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "华夏西路__漕河泾开发区": {
+      "minutes": 42,
+      "walkingMeters": 386,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "6",
+        "11",
+        "9"
+      ],
+      "summary": "6号线 → 11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "华夏西路__虹桥火车站": {
+      "minutes": 54,
+      "walkingMeters": 261,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "6",
+        "11",
+        "10"
+      ],
+      "summary": "6号线 → 11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "华夏西路__五角场": {
+      "minutes": 66,
+      "walkingMeters": 666,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "6",
+        "8",
+        "10"
+      ],
+      "summary": "6号线 → 8号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "华夏西路__张江高科": {
+      "minutes": 38,
+      "walkingMeters": 437,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "6",
+        "7",
+        "2"
+      ],
+      "summary": "6号线 → 7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中春路__人民广场": {
+      "minutes": 49,
+      "walkingMeters": 654,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "9",
+        "1"
+      ],
+      "summary": "9号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中春路__静安寺": {
+      "minutes": 51,
+      "walkingMeters": 782,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "9",
+        "7"
+      ],
+      "summary": "9号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中春路__陆家嘴": {
+      "minutes": 59,
+      "walkingMeters": 388,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中春路__徐家汇": {
+      "minutes": 34,
+      "walkingMeters": 538,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中春路__漕河泾开发区": {
+      "minutes": 21,
+      "walkingMeters": 365,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中春路__虹桥火车站": {
+      "minutes": 29,
+      "walkingMeters": 981,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [],
+      "summary": "高德公交/步行直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中春路__五角场": {
+      "minutes": 77,
+      "walkingMeters": 880,
+      "transfers": 2,
+      "fare": 8,
+      "linesUsed": [
+        "9",
+        "11",
+        "10"
+      ],
+      "summary": "9号线 → 11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "中春路__张江高科": {
+      "minutes": 66,
+      "walkingMeters": 362,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "九亭__人民广场": {
+      "minutes": 53,
+      "walkingMeters": 671,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "9",
+        "1"
+      ],
+      "summary": "9号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "九亭__静安寺": {
+      "minutes": 55,
+      "walkingMeters": 799,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "9",
+        "7"
+      ],
+      "summary": "9号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "九亭__陆家嘴": {
+      "minutes": 63,
+      "walkingMeters": 405,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "九亭__徐家汇": {
+      "minutes": 38,
+      "walkingMeters": 555,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "九亭__漕河泾开发区": {
+      "minutes": 25,
+      "walkingMeters": 382,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "九亭__虹桥火车站": {
+      "minutes": 39,
+      "walkingMeters": 1154,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "九亭__五角场": {
+      "minutes": 82,
+      "walkingMeters": 897,
+      "transfers": 2,
+      "fare": 8,
+      "linesUsed": [
+        "9",
+        "11",
+        "10"
+      ],
+      "summary": "9号线 → 11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "九亭__张江高科": {
+      "minutes": 70,
+      "walkingMeters": 379,
+      "transfers": 1,
+      "fare": 9,
+      "linesUsed": [
+        "9",
+        "2"
+      ],
+      "summary": "9号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "广兰路__人民广场": {
+      "minutes": 37,
+      "walkingMeters": 487,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "广兰路__静安寺": {
+      "minutes": 41,
+      "walkingMeters": 417,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "广兰路__陆家嘴": {
+      "minutes": 28,
+      "walkingMeters": 299,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "广兰路__徐家汇": {
+      "minutes": 54,
+      "walkingMeters": 651,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "广兰路__漕河泾开发区": {
+      "minutes": 60,
+      "walkingMeters": 478,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "广兰路__虹桥火车站": {
+      "minutes": 63,
+      "walkingMeters": 292,
+      "transfers": 0,
+      "fare": 9,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "广兰路__五角场": {
+      "minutes": 60,
+      "walkingMeters": 929,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "广兰路__张江高科": {
+      "minutes": 12,
+      "walkingMeters": 273,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "唐镇__人民广场": {
+      "minutes": 38,
+      "walkingMeters": 315,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "唐镇__静安寺": {
+      "minutes": 42,
+      "walkingMeters": 245,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "唐镇__陆家嘴": {
+      "minutes": 29,
+      "walkingMeters": 127,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "唐镇__徐家汇": {
+      "minutes": 55,
+      "walkingMeters": 479,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "唐镇__漕河泾开发区": {
+      "minutes": 61,
+      "walkingMeters": 306,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "唐镇__虹桥火车站": {
+      "minutes": 64,
+      "walkingMeters": 120,
+      "transfers": 0,
+      "fare": 9,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "唐镇__五角场": {
+      "minutes": 61,
+      "walkingMeters": 757,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "唐镇__张江高科": {
+      "minutes": 13,
+      "walkingMeters": 101,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莘庄__人民广场": {
+      "minutes": 35,
+      "walkingMeters": 238,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莘庄__静安寺": {
+      "minutes": 43,
+      "walkingMeters": 889,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "1",
+        "7"
+      ],
+      "summary": "1号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莘庄__陆家嘴": {
+      "minutes": 45,
+      "walkingMeters": 462,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莘庄__徐家汇": {
+      "minutes": 33,
+      "walkingMeters": 766,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莘庄__漕河泾开发区": {
+      "minutes": 42,
+      "walkingMeters": 631,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "1",
+        "9"
+      ],
+      "summary": "1号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莘庄__虹桥火车站": {
+      "minutes": 56,
+      "walkingMeters": 746,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "4",
+        "10"
+      ],
+      "summary": "1号线 → 4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莘庄__五角场": {
+      "minutes": 69,
+      "walkingMeters": 886,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "1",
+        "10"
+      ],
+      "summary": "1号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莘庄__张江高科": {
+      "minutes": 62,
+      "walkingMeters": 436,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莲花路__人民广场": {
+      "minutes": 30,
+      "walkingMeters": 162,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莲花路__静安寺": {
+      "minutes": 38,
+      "walkingMeters": 813,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "1",
+        "7"
+      ],
+      "summary": "1号线 → 7号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莲花路__陆家嘴": {
+      "minutes": 40,
+      "walkingMeters": 386,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莲花路__徐家汇": {
+      "minutes": 28,
+      "walkingMeters": 690,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莲花路__漕河泾开发区": {
+      "minutes": 36,
+      "walkingMeters": 555,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "1",
+        "9"
+      ],
+      "summary": "1号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莲花路__虹桥火车站": {
+      "minutes": 55,
+      "walkingMeters": 432,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "10"
+      ],
+      "summary": "1号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莲花路__五角场": {
+      "minutes": 63,
+      "walkingMeters": 810,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "1",
+        "10"
+      ],
+      "summary": "1号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "莲花路__张江高科": {
+      "minutes": 56,
+      "walkingMeters": 360,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "御桥__人民广场": {
+      "minutes": 46,
+      "walkingMeters": 376,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "8"
+      ],
+      "summary": "11号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "御桥__静安寺": {
+      "minutes": 50,
+      "walkingMeters": 919,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "18",
+        "2"
+      ],
+      "summary": "18号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "御桥__陆家嘴": {
+      "minutes": 37,
+      "walkingMeters": 801,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "18",
+        "2"
+      ],
+      "summary": "18号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "御桥__徐家汇": {
+      "minutes": 39,
+      "walkingMeters": 531,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "11"
+      ],
+      "summary": "11号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "御桥__漕河泾开发区": {
+      "minutes": 49,
+      "walkingMeters": 448,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "11",
+        "9"
+      ],
+      "summary": "11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "御桥__虹桥火车站": {
+      "minutes": 61,
+      "walkingMeters": 323,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "11",
+        "10"
+      ],
+      "summary": "11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "御桥__五角场": {
+      "minutes": 52,
+      "walkingMeters": 719,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "18",
+        "10"
+      ],
+      "summary": "18号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "御桥__张江高科": {
+      "minutes": 28,
+      "walkingMeters": 775,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "18",
+        "2"
+      ],
+      "summary": "18号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "三林__人民广场": {
+      "minutes": 39,
+      "walkingMeters": 446,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "8"
+      ],
+      "summary": "11号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "三林__静安寺": {
+      "minutes": 45,
+      "walkingMeters": 701,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "三林__陆家嘴": {
+      "minutes": 51,
+      "walkingMeters": 566,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "16",
+        "2"
+      ],
+      "summary": "11号线 → 16号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "三林__徐家汇": {
+      "minutes": 32,
+      "walkingMeters": 601,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "11"
+      ],
+      "summary": "11号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "三林__漕河泾开发区": {
+      "minutes": 42,
+      "walkingMeters": 518,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "9"
+      ],
+      "summary": "11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "三林__虹桥火车站": {
+      "minutes": 53,
+      "walkingMeters": 393,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "11",
+        "10"
+      ],
+      "summary": "11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "三林__五角场": {
+      "minutes": 66,
+      "walkingMeters": 894,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "11",
+        "18",
+        "10"
+      ],
+      "summary": "11号线 → 18号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "三林__张江高科": {
+      "minutes": 43,
+      "walkingMeters": 950,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "18",
+        "2"
+      ],
+      "summary": "11号线 → 18号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "彭浦新村__人民广场": {
+      "minutes": 27,
+      "walkingMeters": 368,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "彭浦新村__静安寺": {
+      "minutes": 42,
+      "walkingMeters": 710,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "彭浦新村__陆家嘴": {
+      "minutes": 40,
+      "walkingMeters": 592,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "彭浦新村__徐家汇": {
+      "minutes": 48,
+      "walkingMeters": 896,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "1"
+      ],
+      "summary": "1号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "彭浦新村__漕河泾开发区": {
+      "minutes": 57,
+      "walkingMeters": 761,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "9"
+      ],
+      "summary": "1号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "彭浦新村__虹桥火车站": {
+      "minutes": 64,
+      "walkingMeters": 585,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "彭浦新村__五角场": {
+      "minutes": 56,
+      "walkingMeters": 395,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [],
+      "summary": "高德公交/步行直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "彭浦新村__张江高科": {
+      "minutes": 56,
+      "walkingMeters": 566,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "1",
+        "2"
+      ],
+      "summary": "1号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "新江湾城__人民广场": {
+      "minutes": 39,
+      "walkingMeters": 480,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "10",
+        "8"
+      ],
+      "summary": "10号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "新江湾城__静安寺": {
+      "minutes": 48,
+      "walkingMeters": 682,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "10",
+        "2"
+      ],
+      "summary": "10号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "新江湾城__陆家嘴": {
+      "minutes": 42,
+      "walkingMeters": 564,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "10",
+        "2"
+      ],
+      "summary": "10号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "新江湾城__徐家汇": {
+      "minutes": 54,
+      "walkingMeters": 680,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "10",
+        "11"
+      ],
+      "summary": "10号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "新江湾城__漕河泾开发区": {
+      "minutes": 66,
+      "walkingMeters": 597,
+      "transfers": 2,
+      "fare": 8,
+      "linesUsed": [
+        "10",
+        "11",
+        "9"
+      ],
+      "summary": "10号线 → 11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "新江湾城__虹桥火车站": {
+      "minutes": 66,
+      "walkingMeters": 295,
+      "transfers": 0,
+      "fare": 8,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "新江湾城__五角场": {
+      "minutes": 21,
+      "walkingMeters": 713,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "新江湾城__张江高科": {
+      "minutes": 59,
+      "walkingMeters": 538,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "10",
+        "2"
+      ],
+      "summary": "10号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "真如__人民广场": {
+      "minutes": 33,
+      "walkingMeters": 691,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "真如__静安寺": {
+      "minutes": 28,
+      "walkingMeters": 621,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "真如__陆家嘴": {
+      "minutes": 35,
+      "walkingMeters": 503,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "真如__徐家汇": {
+      "minutes": 26,
+      "walkingMeters": 521,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "11"
+      ],
+      "summary": "11号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "真如__漕河泾开发区": {
+      "minutes": 37,
+      "walkingMeters": 438,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "11",
+        "9"
+      ],
+      "summary": "11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "真如__虹桥火车站": {
+      "minutes": 43,
+      "walkingMeters": 313,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "11",
+        "10"
+      ],
+      "summary": "11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "真如__五角场": {
+      "minutes": 56,
+      "walkingMeters": 970,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "4",
+        "10"
+      ],
+      "summary": "11号线 → 4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "真如__张江高科": {
+      "minutes": 51,
+      "walkingMeters": 477,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江湾镇__人民广场": {
+      "minutes": 30,
+      "walkingMeters": 610,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "3",
+        "8"
+      ],
+      "summary": "3号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江湾镇__静安寺": {
+      "minutes": 44,
+      "walkingMeters": 936,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "3",
+        "8",
+        "2"
+      ],
+      "summary": "3号线 → 8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江湾镇__陆家嘴": {
+      "minutes": 42,
+      "walkingMeters": 818,
+      "transfers": 2,
+      "fare": 5,
+      "linesUsed": [
+        "3",
+        "8",
+        "2"
+      ],
+      "summary": "3号线 → 8号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江湾镇__徐家汇": {
+      "minutes": 48,
+      "walkingMeters": 644,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "3",
+        "11"
+      ],
+      "summary": "3号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江湾镇__漕河泾开发区": {
+      "minutes": 58,
+      "walkingMeters": 610,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "9"
+      ],
+      "summary": "3号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江湾镇__虹桥火车站": {
+      "minutes": 60,
+      "walkingMeters": 508,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "3",
+        "2"
+      ],
+      "summary": "3号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江湾镇__五角场": {
+      "minutes": 32,
+      "walkingMeters": 621,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "3"
+      ],
+      "summary": "3号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "江湾镇__张江高科": {
+      "minutes": 54,
+      "walkingMeters": 396,
+      "transfers": 2,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "4",
+        "2"
+      ],
+      "summary": "3号线 → 4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金科路__人民广场": {
+      "minutes": 34,
+      "walkingMeters": 470,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金科路__静安寺": {
+      "minutes": 38,
+      "walkingMeters": 400,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金科路__陆家嘴": {
+      "minutes": 24,
+      "walkingMeters": 282,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金科路__徐家汇": {
+      "minutes": 50,
+      "walkingMeters": 634,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金科路__漕河泾开发区": {
+      "minutes": 57,
+      "walkingMeters": 461,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "2",
+        "9"
+      ],
+      "summary": "2号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金科路__虹桥火车站": {
+      "minutes": 60,
+      "walkingMeters": 275,
+      "transfers": 0,
+      "fare": 9,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金科路__五角场": {
+      "minutes": 56,
+      "walkingMeters": 912,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金科路__张江高科": {
+      "minutes": 8,
+      "walkingMeters": 256,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "隆德路__人民广场": {
+      "minutes": 27,
+      "walkingMeters": 717,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "隆德路__静安寺": {
+      "minutes": 22,
+      "walkingMeters": 647,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "隆德路__陆家嘴": {
+      "minutes": 28,
+      "walkingMeters": 529,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "隆德路__徐家汇": {
+      "minutes": 19,
+      "walkingMeters": 547,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "11"
+      ],
+      "summary": "11号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "隆德路__漕河泾开发区": {
+      "minutes": 30,
+      "walkingMeters": 464,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "11",
+        "9"
+      ],
+      "summary": "11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "隆德路__虹桥火车站": {
+      "minutes": 37,
+      "walkingMeters": 339,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "10"
+      ],
+      "summary": "11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "隆德路__五角场": {
+      "minutes": 53,
+      "walkingMeters": 717,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "10"
+      ],
+      "summary": "11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "隆德路__张江高科": {
+      "minutes": 45,
+      "walkingMeters": 503,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌平路__人民广场": {
+      "minutes": 25,
+      "walkingMeters": 518,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "7",
+        "1"
+      ],
+      "summary": "7号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌平路__静安寺": {
+      "minutes": 17,
+      "walkingMeters": 221,
+      "transfers": 0,
+      "fare": 2,
+      "linesUsed": [],
+      "summary": "高德公交/步行直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌平路__陆家嘴": {
+      "minutes": 27,
+      "walkingMeters": 585,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "7",
+        "2"
+      ],
+      "summary": "7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌平路__徐家汇": {
+      "minutes": 27,
+      "walkingMeters": 554,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "7",
+        "9"
+      ],
+      "summary": "7号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌平路__漕河泾开发区": {
+      "minutes": 33,
+      "walkingMeters": 381,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "7",
+        "9"
+      ],
+      "summary": "7号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌平路__虹桥火车站": {
+      "minutes": 42,
+      "walkingMeters": 578,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "7",
+        "2"
+      ],
+      "summary": "7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌平路__五角场": {
+      "minutes": 53,
+      "walkingMeters": 1215,
+      "transfers": 2,
+      "fare": 6,
+      "linesUsed": [
+        "7",
+        "2",
+        "10"
+      ],
+      "summary": "7号线 → 2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "昌平路__张江高科": {
+      "minutes": 43,
+      "walkingMeters": 559,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "7",
+        "2"
+      ],
+      "summary": "7号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南京西路__人民广场": {
+      "minutes": 14,
+      "walkingMeters": 487,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南京西路__静安寺": {
+      "minutes": 14,
+      "walkingMeters": 417,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南京西路__陆家嘴": {
+      "minutes": 15,
+      "walkingMeters": 299,
+      "transfers": 0,
+      "fare": 4,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南京西路__徐家汇": {
+      "minutes": 29,
+      "walkingMeters": 865,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "2",
+        "11"
+      ],
+      "summary": "2号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南京西路__漕河泾开发区": {
+      "minutes": 39,
+      "walkingMeters": 621,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "12",
+        "9"
+      ],
+      "summary": "12号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南京西路__虹桥火车站": {
+      "minutes": 36,
+      "walkingMeters": 292,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南京西路__五角场": {
+      "minutes": 42,
+      "walkingMeters": 929,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "2",
+        "10"
+      ],
+      "summary": "2号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南京西路__张江高科": {
+      "minutes": 32,
+      "walkingMeters": 273,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "2"
+      ],
+      "summary": "2号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥路__人民广场": {
+      "minutes": 31,
+      "walkingMeters": 766,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥路__静安寺": {
+      "minutes": 26,
+      "walkingMeters": 696,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥路__陆家嘴": {
+      "minutes": 33,
+      "walkingMeters": 578,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥路__徐家汇": {
+      "minutes": 24,
+      "walkingMeters": 846,
+      "transfers": 1,
+      "fare": 3,
+      "linesUsed": [
+        "10",
+        "11"
+      ],
+      "summary": "10号线 → 11号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥路__漕河泾开发区": {
+      "minutes": 26,
+      "walkingMeters": 714,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "9"
+      ],
+      "summary": "4号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥路__虹桥火车站": {
+      "minutes": 29,
+      "walkingMeters": 461,
+      "transfers": 0,
+      "fare": 5,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥路__五角场": {
+      "minutes": 52,
+      "walkingMeters": 839,
+      "transfers": 0,
+      "fare": 6,
+      "linesUsed": [
+        "10"
+      ],
+      "summary": "10号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "虹桥路__张江高科": {
+      "minutes": 49,
+      "walkingMeters": 552,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "宜山路__人民广场": {
+      "minutes": 32,
+      "walkingMeters": 583,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "1"
+      ],
+      "summary": "4号线 → 1号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "宜山路__静安寺": {
+      "minutes": 31,
+      "walkingMeters": 798,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "宜山路__陆家嘴": {
+      "minutes": 38,
+      "walkingMeters": 680,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "宜山路__徐家汇": {
+      "minutes": 26,
+      "walkingMeters": 1066,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "宜山路__漕河泾开发区": {
+      "minutes": 25,
+      "walkingMeters": 893,
+      "transfers": 0,
+      "fare": 3,
+      "linesUsed": [
+        "9"
+      ],
+      "summary": "9号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "宜山路__虹桥火车站": {
+      "minutes": 37,
+      "walkingMeters": 661,
+      "transfers": 1,
+      "fare": 5,
+      "linesUsed": [
+        "4",
+        "10"
+      ],
+      "summary": "4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "宜山路__五角场": {
+      "minutes": 59,
+      "walkingMeters": 1033,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "10"
+      ],
+      "summary": "3号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "宜山路__张江高科": {
+      "minutes": 52,
+      "walkingMeters": 456,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "4",
+        "2"
+      ],
+      "summary": "4号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南翔__人民广场": {
+      "minutes": 52,
+      "walkingMeters": 777,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南翔__静安寺": {
+      "minutes": 46,
+      "walkingMeters": 707,
+      "transfers": 1,
+      "fare": 6,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南翔__陆家嘴": {
+      "minutes": 53,
+      "walkingMeters": 589,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南翔__徐家汇": {
+      "minutes": 44,
+      "walkingMeters": 607,
+      "transfers": 0,
+      "fare": 7,
+      "linesUsed": [
+        "11"
+      ],
+      "summary": "11号线直达",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南翔__漕河泾开发区": {
+      "minutes": 55,
+      "walkingMeters": 524,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "11",
+        "9"
+      ],
+      "summary": "11号线 → 9号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南翔__虹桥火车站": {
+      "minutes": 61,
+      "walkingMeters": 399,
+      "transfers": 1,
+      "fare": 8,
+      "linesUsed": [
+        "11",
+        "10"
+      ],
+      "summary": "11号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南翔__五角场": {
+      "minutes": 75,
+      "walkingMeters": 1056,
+      "transfers": 2,
+      "fare": 8,
+      "linesUsed": [
+        "11",
+        "4",
+        "10"
+      ],
+      "summary": "11号线 → 4号线 → 10号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "南翔__张江高科": {
+      "minutes": 69,
+      "walkingMeters": 563,
+      "transfers": 1,
+      "fare": 9,
+      "linesUsed": [
+        "11",
+        "2"
+      ],
+      "summary": "11号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "金沙江路__张江高科": {
+      "minutes": 46,
+      "walkingMeters": 520,
+      "transfers": 1,
+      "fare": 7,
+      "linesUsed": [
+        "3",
+        "2"
+      ],
+      "summary": "3号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "同济大学__人民广场": {
+      "minutes": 28,
+      "walkingMeters": 418,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "10",
+        "8"
+      ],
+      "summary": "10号线 → 8号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    },
+    "同济大学__陆家嘴": {
+      "minutes": 31,
+      "walkingMeters": 502,
+      "transfers": 1,
+      "fare": 4,
+      "linesUsed": [
+        "10",
+        "2"
+      ],
+      "summary": "10号线 → 2号线",
+      "source": "amap",
+      "fetchedAt": "2026-12-08"
+    }
+  }
+}

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>折中费雷达 — 上海双人租房选址与公平分摊</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <circle cx="12" cy="12" r="4.5" stroke-dasharray="2.5 2"/>
+            <path d="M12 12L17.5 6.5"/>
+            <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <div class="brand-name">折中费雷达</div>
+          <div class="brand-desc">上海双人租房选址与公平分摊</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="功能视图切换">
+        <button class="nav-tab active" role="tab" aria-selected="true" data-tab="workbench">
+          <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 6.5L9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20V6.5z"/>
+            <path d="M9 4v13.5M15 6.5V20"/>
+          </svg>
+          <span>选址工作台</span>
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="audit">
+          <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12h3.5l2.5-6.5L13 18l2.5-6H21"/>
+          </svg>
+          <span>折中费体检</span>
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="matrix">
+          <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/>
+            <rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/>
+            <rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/>
+            <rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/>
+          </svg>
+          <span>商圈省钱矩阵</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="btn btn-ghost" id="btnOpenPoster">
+          <svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3.5" y="4.5" width="17" height="15" rx="2"/>
+            <circle cx="9" cy="9.5" r="1.5"/>
+            <path d="M20.5 15.5l-4.8-4.5-6.2 6-2.5-2.2-3.5 3.2"/>
+          </svg>
+          <span>导出报告卡</span>
+        </button>
+        <button class="btn btn-subtle" id="btnOpenLLM" aria-label="配置数据源与大模型引擎">
+          <span class="status-dot" id="llmStatusDot" aria-hidden="true"></span>
+          <span id="llmStatusText">数据与引擎</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- ==================== 视图 1：选址工作台 ==================== -->
+    <section id="tab-workbench" class="tab-panel active" role="tabpanel">
+      <div class="workbench-layout">
+        <!-- 左侧控制栏：克制留白、渐进式信息披露 -->
+        <aside class="control-rail">
+          <!-- 模块 A：自然语言需求输入 -->
+          <div class="surface ai-composer">
+            <div class="section-head">
+              <div class="section-title">
+                <svg class="ui-icon icon-accent" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3z"/>
+                  <path d="M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7L19 15z"/>
+                </svg>
+                <h2>描述你俩的通勤与租房偏好</h2>
+              </div>
+              <span class="engine-pill" id="aiEngineBadge">本地解析</span>
+            </div>
+
+            <label for="aiPromptInput" class="sr-only">输入双人租房需求</label>
+            <textarea
+              id="aiPromptInput"
+              class="composer-input"
+              placeholder="例如：我在张江每周居家两天，对象在静安寺早九晚六，预算 6500 以内，不要老破小、要电梯，不想换乘，明年我可能跳槽去前滩"
+            ></textarea>
+
+            <div class="quick-prompts" id="aiQuickTags" aria-label="快捷补充条件">
+              <button type="button" class="tag-pill" data-append="不要老破小，要电梯次新房">要电梯次新</button>
+              <button type="button" class="tag-pill" data-append="我每周居家两天">A 居家两天</button>
+              <button type="button" class="tag-pill" data-append="不想换乘，最好地铁直达">地铁直达</button>
+              <button type="button" class="tag-pill" data-append="怕早高峰限流挤不上车">避开限流</button>
+              <button type="button" class="tag-pill" data-append="明年我可能跳槽去前滩">抗跳槽推演</button>
+            </div>
+
+            <div class="composer-footer">
+              <span class="helper-hint">按 Ctrl + Enter 快速推演</span>
+              <button type="button" class="btn btn-primary" id="btnRunAI">解析并重算</button>
+            </div>
+
+            <div class="parsed-chips" id="parsedChips"></div>
+            <div class="advisor-note" id="aiReplyBox"></div>
+          </div>
+
+          <!-- 模块 B：基础通勤站点与经典案例 -->
+          <div class="surface">
+            <div class="section-head">
+              <div class="section-title">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="5" y="3.5" width="14" height="13.5" rx="3"/>
+                  <path d="M5 10.5h14M8.5 14h.01M15.5 14h.01M8 17l-2 3.5M16 17l2 3.5M7.5 19.5h9"/>
+                </svg>
+                <h2>双人上班站点与品质</h2>
+              </div>
+              <button type="button" class="link-action" id="btnResetConfig">恢复默认</button>
+            </div>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="selectWorkA"><span class="person-dot dot-a"></span>A 上班站点</label>
+                <select id="selectWorkA"></select>
+              </div>
+              <div class="field">
+                <label for="selectWorkB"><span class="person-dot dot-b"></span>B 上班站点</label>
+                <select id="selectWorkB"></select>
+              </div>
+            </div>
+
+            <!-- 精准公司/写字楼地址定位（高德地理编码 + 本地热门园区兜底） -->
+            <div class="address-lookup">
+              <label for="officeAddressInput" class="address-label">按写字楼 / 公司名精准定位（自动算接驳耗时）</label>
+              <div class="address-row">
+                <input type="text" id="officeAddressInput" placeholder="如：米哈游 / 字节跳动 / 静安嘉里中心" />
+                <button type="button" class="btn btn-subtle btn-sm" id="btnSetOfficeA">设为 A</button>
+                <button type="button" class="btn btn-subtle btn-sm" id="btnSetOfficeB">设为 B</button>
+              </div>
+              <div class="active-places" id="activePlacesBar"></div>
+            </div>
+
+            <div class="field-grid" style="margin-top: 12px;">
+              <div class="field">
+                <label for="selectQuality">房源品质档位</label>
+                <select id="selectQuality"></select>
+              </div>
+              <div class="field">
+                <label for="inputBudgetMax">月租上限（0 为不限）</label>
+                <input type="number" id="inputBudgetMax" step="500" min="0" max="20000" value="0" />
+              </div>
+            </div>
+
+            <!-- 经典场景切换 -->
+            <div class="subsection-label">常见跨区案例</div>
+            <div class="preset-list" id="presetGrid"></div>
+
+            <!-- 渐进式披露：进阶时间权重与硬约束 -->
+            <details class="advanced-drawer">
+              <summary class="drawer-summary">
+                <span class="drawer-title">
+                  <svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 7h9M17 7h3M4 17h3M11 17h9"/>
+                    <circle cx="15" cy="7" r="2"/>
+                    <circle cx="9" cy="17" r="2"/>
+                  </svg>
+                  <span>更多筛选与时间权重</span>
+                </span>
+                <svg class="ui-icon drawer-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </summary>
+
+              <div class="drawer-body">
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="rangeDaysA" class="label-split"><span>A 每周通勤</span><strong id="lblDaysA" class="num">5 天</strong></label>
+                    <input type="range" id="rangeDaysA" min="1" max="6" step="1" value="5" />
+                  </div>
+                  <div class="field">
+                    <label for="rangeDaysB" class="label-split"><span>B 每周通勤</span><strong id="lblDaysB" class="num">5 天</strong></label>
+                    <input type="range" id="rangeDaysB" min="1" max="6" step="1" value="5" />
+                  </div>
+                </div>
+
+                <div class="field" style="margin-top: 14px;">
+                  <label for="rangeHourlyVal" class="label-split">
+                    <span>通勤时间折现权重</span>
+                    <strong id="lblHourlyVal" class="num text-accent">¥35 / 小时</strong>
+                  </label>
+                  <input type="range" id="rangeHourlyVal" min="0" max="120" step="5" value="35" />
+                  <div class="range-scale"><span>只看省房租</span><span>平衡</span><span>极度看重睡眠</span></div>
+                </div>
+
+                <div class="field-grid" style="margin-top: 14px;">
+                  <div class="field">
+                    <label for="rangeMaxCommute" class="label-split"><span>单程上限</span><strong id="lblMaxCommute" class="num">60 分钟</strong></label>
+                    <input type="range" id="rangeMaxCommute" min="25" max="75" step="5" value="60" />
+                  </div>
+                  <div class="field">
+                    <label for="selectMaxTransfers">最多换乘次数</label>
+                    <select id="selectMaxTransfers">
+                      <option value="2">最多 2 次</option>
+                      <option value="1">最多 1 次</option>
+                      <option value="0">0 次（直达）</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="check-group">
+                  <label class="check-item"><input type="checkbox" id="chkElevator" /><span>偏好电梯次新小区</span></label>
+                  <label class="check-item"><input type="checkbox" id="chkAvoidCrowd" /><span>避开早高峰限流站点</span></label>
+                  <label class="check-item"><input type="checkbox" id="chkLivability" /><span>看重商业配套与公园养宠</span></label>
+                </div>
+              </div>
+            </details>
+          </div>
+        </aside>
+
+        <!-- 右侧主视区：账本对比条 + 建筑级地图画布 + 详情分摊 + 帕累托分析 -->
+        <div class="canvas-stage">
+          <!-- 三方案对比账本条（非通用卡片，采用建筑账本分隔结构） -->
+          <div class="ledger-strip" id="recoGrid" aria-label="三大推荐方案对比"></div>
+
+          <!-- 视觉核心：上海环线与地铁热力图画布 -->
+          <section class="map-sheet" aria-label="上海环线热力与双人通勤路径图">
+            <div class="map-header">
+              <div>
+                <h2 class="map-title">上海环线热力与早高峰通勤路径</h2>
+                <p class="map-subtitle">点击地图上任意地铁站，实时查看详细账单、社区口碑与双人分摊建议</p>
+              </div>
+              <div class="map-legend" aria-label="图例">
+                <span class="legend-item"><i class="swatch swatch-low"></i>高性价比</span>
+                <span class="legend-item"><i class="swatch swatch-mid"></i>居中</span>
+                <span class="legend-item"><i class="swatch swatch-high"></i>内环溢价</span>
+                <span class="legend-divider"></span>
+                <span class="legend-item"><i class="line-swatch line-a"></i>A 路线</span>
+                <span class="legend-item"><i class="line-swatch line-b"></i>B 路线</span>
+              </div>
+            </div>
+            <div class="map-frame">
+              <svg id="shanghaiMapSvg" class="map-svg" role="img" aria-label="上海64个核心地铁站双人选址热力分布图"></svg>
+            </div>
+          </section>
+
+          <!-- 站点深度账单 + 帕累托公平分摊调解 -->
+          <div class="split-two">
+            <section class="surface" id="stationDetailPanel" aria-label="当前站点详细账单与社区口碑"></section>
+            <section class="surface" id="fairSplitPanel" aria-label="帕累托公平房租分摊调解"></section>
+          </div>
+
+          <!-- 帕累托前沿散点图 + Top 8 榜单 -->
+          <div class="split-two">
+            <section class="surface">
+              <div class="section-head">
+                <div class="section-title">
+                  <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 19.5h16M5.5 19.5V5"/>
+                    <circle cx="9.5" cy="14" r="1.5"/>
+                    <circle cx="13.5" cy="10.5" r="1.5"/>
+                    <circle cx="18" cy="8" r="1.5"/>
+                    <path d="M9.5 14l4-3.5L18 8" stroke-dasharray="2 2"/>
+                  </svg>
+                  <h2>帕累托前沿：支出与通勤权衡</h2>
+                </div>
+                <span class="meta-muted">绿线为最优边界</span>
+              </div>
+              <svg id="paretoChartSvg" class="chart-svg" role="img" aria-label="帕累托前沿散点图"></svg>
+              <div class="pareto-legend">
+                <span class="legend-item"><i class="swatch swatch-low"></i>帕累托最优边界站</span>
+                <span class="legend-item"><i class="swatch swatch-mid"></i>当前选中站</span>
+                <span class="legend-item"><i class="swatch swatch-high"></i>地理折中对照站</span>
+              </div>
+              <p class="pareto-note">越靠左下角，代表月现金支出越低且两人总通勤越短。点击任意散点可直接切换查看该站详情。</p>
+            </section>
+
+            <section class="surface">
+              <div class="section-head">
+                <div class="section-title">
+                  <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="9" r="5"/>
+                    <path d="M9.5 13.5L8 21l4-2.2L16 21l-1.5-7.5"/>
+                  </svg>
+                  <h2>全城推荐站点排行</h2>
+                </div>
+                <span class="meta-muted" id="feasibleCountText"></span>
+              </div>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>排名</th>
+                      <th>地铁站</th>
+                      <th class="num-col">基准月租</th>
+                      <th class="num-col">A / B 通勤</th>
+                      <th class="num-col">综合月成本</th>
+                    </tr>
+                  </thead>
+                  <tbody id="topRankBody"></tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 视图 2：折中费体检 ==================== -->
+    <section id="tab-audit" class="tab-panel" role="tabpanel">
+      <div class="audit-container">
+        <div class="surface audit-hero-box">
+          <div class="audit-intro">
+            <h1>30 秒测出你们每月多交了多少「折中费」</h1>
+            <p>填好两人上班站点、现在住的地铁站和实付月租，系统按同品质标准测算你们为了追求地理居中多付的隐性成本。</p>
+          </div>
+
+          <div class="audit-form-grid">
+            <div class="field">
+              <label for="auditWorkA"><span class="person-dot dot-a"></span>A 上班站点</label>
+              <select id="auditWorkA"></select>
+            </div>
+            <div class="field">
+              <label for="auditWorkB"><span class="person-dot dot-b"></span>B 上班站点</label>
+              <select id="auditWorkB"></select>
+            </div>
+            <div class="field">
+              <label for="auditCurrentStation">现住地铁站</label>
+              <select id="auditCurrentStation"></select>
+            </div>
+            <div class="field">
+              <label for="auditCurrentRent">当前实付月租（元）</label>
+              <input type="number" id="auditCurrentRent" value="7200" step="100" min="1500" max="30000" />
+            </div>
+          </div>
+
+          <div class="audit-actions">
+            <label class="check-item">
+              <input type="checkbox" id="chkSubmitUgcRent" />
+              <span>匿名贡献本次实付月租，校准该站上海基准库</span>
+            </label>
+            <div class="btn-group">
+              <button type="button" class="btn btn-primary" id="btnRunAudit">开始体检</button>
+              <button type="button" class="btn btn-subtle" id="btnAuditPoster">导出诊断海报</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="auditResultContainer"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 视图 3：8×8 商圈省钱矩阵 ==================== -->
+    <section id="tab-matrix" class="tab-panel" role="tabpanel">
+      <div class="surface matrix-surface">
+        <div class="matrix-header">
+          <div>
+            <h1>上海 8 大商务区最省钱选址矩阵</h1>
+            <p>行列交叉格为两人跨区通勤的最省钱站点。切换品质档位时整张矩阵实时重算，点击任意一格即可进入地图深度分析。</p>
+          </div>
+          <div class="matrix-controls">
+            <label for="matrixQualitySelect" class="sr-only">选择房源品质档位</label>
+            <select id="matrixQualitySelect" class="select-compact"></select>
+            <span class="matrix-stat-pill" id="matrixSummaryTag"></span>
+          </div>
+        </div>
+
+        <div class="matrix-scroll">
+          <table class="matrix-table" id="matrixTable"></table>
+        </div>
+
+        <div class="matrix-focus-bar" id="matrixHighlightBar"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 地图悬浮提示 -->
+  <div id="mapTooltip" class="map-tooltip" role="tooltip"></div>
+
+  <!-- 分享海报 Modal -->
+  <div id="posterModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="posterModalTitle">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="posterModalTitle">导出双人选址报告卡</h2>
+        <button type="button" class="icon-btn" id="btnClosePoster" aria-label="关闭弹窗">
+          <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+      <p class="modal-desc">3:4 竖版高清 PNG，适合直接发给另一半讨论或保存留档。</p>
+      <canvas id="posterCanvas" class="poster-preview"></canvas>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-subtle" id="btnCopyPersuasion">复制沟通话术</button>
+        <button type="button" class="btn btn-primary" id="btnDownloadPoster">下载 PNG 报告卡</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 数据源与大模型引擎配置 Modal -->
+  <div id="llmModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="llmModalTitle">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="llmModalTitle">数据源与 AI 引擎设置</h2>
+        <button type="button" class="icon-btn" id="btnCloseLLM" aria-label="关闭弹窗">
+          <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab active" data-modal-tab="amap">高德地图与房源数据</button>
+        <button type="button" class="modal-tab" data-modal-tab="llm">外部大模型 API</button>
+      </div>
+
+      <!-- 面板 1：高德地图与真实数据管线 -->
+      <div class="modal-tab-pane active" id="modal-pane-amap">
+        <div class="data-status-grid" id="liveDataStatusGrid"></div>
+
+        <div class="field" style="margin-top: 14px;">
+          <label for="amapApiKey">高德开放平台「Web 服务」Key（选填，也可写入项目 .env）</label>
+          <input type="password" id="amapApiKey" placeholder="输入高德 Web 服务 Key，支持任意门牌解析与实时早高峰核验" />
+        </div>
+
+        <div id="amapTestFeedback" class="feedback-line"></div>
+
+        <div class="cli-guide">
+          <div class="cli-guide-title">离线批量更新真实数据脚本</div>
+          <code>node scripts/fetch-amap-matrix.mjs --mode=cbd --fetch-poi</code>
+          <code>node scripts/build-rent-dataset.mjs --input data/sample-listings.csv</code>
+        </div>
+
+        <div class="modal-foot" style="margin-top: 16px;">
+          <button type="button" class="btn btn-subtle" id="btnTestAmap">测试连通性</button>
+          <button type="button" class="btn btn-primary" id="btnSaveAmap">保存高德配置</button>
+        </div>
+      </div>
+
+      <!-- 面板 2：外部大模型 API -->
+      <div class="modal-tab-pane" id="modal-pane-llm">
+        <p class="modal-desc">
+          默认使用内置中文语义解析与确定性引擎，无需 Key 即可离线运行。如需接入 DeepSeek、通义千问或 OpenAI 兼容接口，可在此填入配置（仅存本地浏览器）。
+        </p>
+
+        <label class="check-item" style="margin-bottom: 14px;">
+          <input type="checkbox" id="llmEnabledChk" />
+          <span>启用外部大模型接口</span>
+        </label>
+
+        <div class="field" style="margin-bottom: 12px;">
+          <label for="llmBaseUrl">API Base URL</label>
+          <input type="text" id="llmBaseUrl" placeholder="https://api.deepseek.com/v1" />
+        </div>
+        <div class="field" style="margin-bottom: 12px;">
+          <label for="llmModel">模型名称</label>
+          <input type="text" id="llmModel" placeholder="deepseek-chat" />
+        </div>
+        <div class="field" style="margin-bottom: 20px;">
+          <label for="llmApiKey">API Key</label>
+          <input type="password" id="llmApiKey" placeholder="sk-..." />
+        </div>
+
+        <div class="modal-foot">
+          <button type="button" class="btn btn-subtle" id="btnCancelLLM">取消</button>
+          <button type="button" class="btn btn-primary" id="btnSaveLLM">保存设置</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
